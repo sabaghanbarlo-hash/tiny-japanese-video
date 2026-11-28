@@ -1,0 +1,11 @@
+title: Alex ordered 3 bottles like this. Wrong!
+episode: 54
+format: mistake
+scene: izakaya
+weather: none
+
+Alex: ビールを さんほん ください！ | Three bottles, sanhon!
+Mika: さんほん？ ちがうよ！ | Sanhon? No!
+Mika: ビールを さんぼん ください。 | Three bottles of beer, please.
+
+vocab: さんぼん | sanbon | 3 (long things like bottles)

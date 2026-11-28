@@ -1,0 +1,11 @@
+title: Say cute in Japanese in 10 seconds
+episode: 40
+format: practice
+scene: park
+weather: none
+
+Alex: みて！ いぬです！ | Look! A dog!
+Mika: わあ、かわいい！ | Wow, so cute!
+Alex: ほんとうに かわいいね！ | Really cute!
+
+vocab: かわいい | kawaii | Cute

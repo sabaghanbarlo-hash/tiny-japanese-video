@@ -1,0 +1,11 @@
+title: Alex said 9 o'clock like this. Oops!
+episode: 26
+format: mistake
+scene: station
+weather: none
+
+Alex: きゅうじに おきます！ | I wake up at kyuu-ji!
+Mika: きゅうじ？ ちがうよ！ | Kyuu-ji? No!
+Mika: くじに おきます。 | I wake up at 9 o'clock.
+
+vocab: くじ | kuji | 9 o'clock

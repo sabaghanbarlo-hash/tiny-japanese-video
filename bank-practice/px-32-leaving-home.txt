@@ -1,0 +1,11 @@
+title: Leaving home in Japan? Say this every day
+episode: 32
+format: practice
+scene: home
+weather: none
+
+Alex: いってきます！ | I'm off!
+Mika: いってらっしゃい！ | Have a good day!
+Alex: ありがとう！ | Thank you!
+
+vocab: いってきます | ittekimasu | I'm leaving (and coming back)

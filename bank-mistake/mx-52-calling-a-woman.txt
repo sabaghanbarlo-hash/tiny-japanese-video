@@ -1,0 +1,11 @@
+title: Alex called a woman like this. Oops!
+episode: 52
+format: mistake
+scene: street
+weather: none
+
+Alex: おばさん、すみません！ | Auntie, excuse me!
+Mika: おばさん！？ | Auntie?!
+Mika: おねえさん、だよ。 | It's onee-san.
+
+vocab: おねえさん | oneesan | Miss / big sister

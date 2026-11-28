@@ -1,0 +1,11 @@
+title: Alex said the cat is cute like this. Oops!
+episode: 41
+format: mistake
+scene: home
+weather: none
+
+Alex: ねこが かわいそう！ | The cat is kawaisou!
+Mika: かわいそう は「かわいい」じゃ ないよ！ | 'Kawaisou' means poor thing!
+Mika: かわいい、だよ。 | It's kawaii.
+
+vocab: かわいい | kawaii | Cute

@@ -1,0 +1,11 @@
+title: Alex introduced his friend like this. Oops!
+episode: 30
+format: mistake
+scene: cafe
+weather: none
+
+Alex: これは ケンジです。 | This (thing) is Kenji.
+Mika: ひとには「これ」は つかわないよ！ | You don't say 'kore' for people!
+Mika: こちらは ケンジです。 | This is Kenji.
+
+vocab: こちら | kochira | This person (polite)

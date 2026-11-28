@@ -1,0 +1,11 @@
+title: Say your age in Japanese in 10 seconds
+episode: 28
+format: practice
+scene: cafe
+weather: none
+
+Mika: なんさいですか。 | How old are you?
+Alex: にじゅうごさいです。 | I'm 25.
+Mika: わかいですね！ | So young!
+
+vocab: にじゅうごさいです | nijuugo sai desu | I'm 25 years old

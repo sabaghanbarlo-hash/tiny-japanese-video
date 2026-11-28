@@ -1,0 +1,11 @@
+title: Say you are tired in Japanese in 10 seconds
+episode: 25
+format: practice
+scene: park
+weather: none
+
+Alex: つかれました。 | I'm tired.
+Mika: ちょっと やすもう。 | Let's rest a bit.
+Alex: そうだね。 | Good idea.
+
+vocab: つかれました | tsukaremashita | I'm tired

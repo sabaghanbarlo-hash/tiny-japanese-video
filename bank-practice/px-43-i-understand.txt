@@ -1,0 +1,11 @@
+title: Say you understand in Japanese
+episode: 43
+format: practice
+scene: classroom
+weather: none
+
+Mika: わかりましたか。 | Do you understand?
+Alex: はい、わかりました！ | Yes, I understand!
+Mika: よかった！ | Great!
+
+vocab: わかりました | wakarimashita | I understand

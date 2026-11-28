@@ -1,0 +1,11 @@
+title: Alex said 3 minutes like this. Wrong!
+episode: 46
+format: mistake
+scene: station
+weather: none
+
+Alex: さんふん かかります！ | It takes san-fun!
+Mika: さんふん？ ちがうよ！ | San-fun? No!
+Mika: さんぷん かかります。 | It takes 3 minutes.
+
+vocab: さんぷん | sanpun | 3 minutes

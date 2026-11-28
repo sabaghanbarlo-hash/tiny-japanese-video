@@ -1,0 +1,11 @@
+title: Say amazing in Japanese in 10 seconds
+episode: 41
+format: practice
+scene: sakura
+weather: none
+
+Alex: みて！ さくらです！ | Look! Cherry blossoms!
+Mika: すごい！ | Amazing!
+Alex: きれいですね！ | They're beautiful!
+
+vocab: すごい | sugoi | Amazing

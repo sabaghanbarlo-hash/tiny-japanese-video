@@ -1,0 +1,11 @@
+title: Alex said the date like this. Oops!
+episode: 23
+format: mistake
+scene: classroom
+weather: none
+
+Alex: じゅうにがつ いちにち です！ | December one-day! (wrong word)
+Mika: ちがうよ！ | No, no!
+Mika: じゅうにがつ ついたち です。 | December 1st.
+
+vocab: ついたち | tsuitachi | The 1st of the month

@@ -1,0 +1,11 @@
+title: Need a second? Say this in Japanese
+episode: 34
+format: practice
+scene: street
+weather: none
+
+Alex: ちょっと まって ください。 | Please wait a moment.
+Mika: はい、まって います。 | Okay, I'm waiting.
+Alex: おまたせ！ | Sorry to keep you waiting!
+
+vocab: ちょっと まって ください | chotto matte kudasai | Please wait a moment

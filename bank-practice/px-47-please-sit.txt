@@ -1,0 +1,11 @@
+title: Offer a seat in Japanese
+episode: 47
+format: practice
+scene: cafe
+weather: none
+
+Mika: どうぞ、すわって ください。 | Please, sit down.
+Alex: ありがとうございます。 | Thank you.
+Mika: コーヒーは いかがですか。 | Would you like some coffee?
+
+vocab: すわって ください | suwatte kudasai | Please sit down

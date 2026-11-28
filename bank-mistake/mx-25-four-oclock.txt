@@ -1,0 +1,11 @@
+title: Alex said 4 o'clock like this. Wrong!
+episode: 25
+format: mistake
+scene: station
+weather: none
+
+Alex: しじに あいましょう！ | Let's meet at shi-ji!
+Mika: しじ？ ちがうよ！ | Shi-ji? No!
+Mika: よじに あいましょう。 | Let's meet at 4 o'clock.
+
+vocab: よじ | yoji | 4 o'clock

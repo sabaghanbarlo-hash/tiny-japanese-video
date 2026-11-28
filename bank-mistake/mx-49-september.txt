@@ -1,0 +1,11 @@
+title: Alex said September like this. Wrong!
+episode: 49
+format: mistake
+scene: classroom
+weather: none
+
+Alex: きゅうがつに にほんへ いきます！ | I'll go to Japan in kyuu-gatsu!
+Mika: きゅうがつ？ ちがうよ！ | Kyuu-gatsu? No!
+Mika: くがつに にほんへ いきます。 | I'll go to Japan in September.
+
+vocab: くがつ | kugatsu | September

@@ -1,0 +1,11 @@
+title: Need help in Japan? Say this
+episode: 49
+format: practice
+scene: street
+weather: none
+
+Alex: すみません、たすけて ください。 | Excuse me, please help me.
+Mika: どうしましたか。 | What's wrong?
+Alex: みちが わかりません。 | I don't know the way.
+
+vocab: たすけて ください | tasukete kudasai | Please help me

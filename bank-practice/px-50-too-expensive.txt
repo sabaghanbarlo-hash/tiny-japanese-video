@@ -1,0 +1,11 @@
+title: Too pricey? Say this in Japanese
+episode: 50
+format: practice
+scene: store
+weather: none
+
+Alex: ちょっと たかいですね。 | It's a bit expensive.
+Mika: これは やすいですよ。 | This one is cheap.
+Alex: じゃあ、これを ください。 | Then I'll take this.
+
+vocab: たかい | takai | Expensive

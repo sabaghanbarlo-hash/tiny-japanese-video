@@ -1,0 +1,11 @@
+title: Alex said goodbye like this. Never do it!
+episode: 22
+format: mistake
+scene: street
+weather: none
+
+Alex: さようなら！ | Goodbye! (it sounds final!)
+Mika: えっ！？ もう あえないの？ | What?! We won't meet again?
+Mika: またね、だよ！ | It's mata ne!
+
+vocab: またね | matane | See you (casual)

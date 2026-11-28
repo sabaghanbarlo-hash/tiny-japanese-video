@@ -1,0 +1,11 @@
+title: Alex mixed up a family word. Oops!
+episode: 42
+format: mistake
+scene: home
+weather: none
+
+Alex: わたしの おとうとは ごじゅっさいです。 | My little brother is 50!
+Mika: それは おとうさんでしょ！ | That's your dad!
+Mika: ちちは ごじゅっさいです。 | My father is 50.
+
+vocab: おとうと | otouto | Younger brother

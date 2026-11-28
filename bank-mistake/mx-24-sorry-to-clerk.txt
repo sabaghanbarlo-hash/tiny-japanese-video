@@ -1,0 +1,11 @@
+title: Alex said sorry to a shop clerk like this. Oops!
+episode: 24
+format: mistake
+scene: store
+weather: none
+
+Alex: ごめん！ | Sorry! (too casual!)
+Mika: おみせの ひとには ていねいに！ | Be polite to shop staff!
+Mika: すみません、だよ。 | It's sumimasen.
+
+vocab: すみません | sumimasen | Excuse me / sorry

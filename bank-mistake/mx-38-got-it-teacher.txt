@@ -1,0 +1,11 @@
+title: Alex said got it to his teacher like this. Oops!
+episode: 38
+format: mistake
+scene: classroom
+weather: none
+
+Alex: わかった！ | Got it! (too casual!)
+Mika: せんせいには ていねいに！ | Be polite to your teacher!
+Mika: わかりました！ | I understand!
+
+vocab: わかりました | wakarimashita | I understand

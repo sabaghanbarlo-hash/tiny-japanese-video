@@ -1,0 +1,11 @@
+title: Alex ordered like this at an izakaya. Rude!
+episode: 27
+format: mistake
+scene: izakaya
+weather: none
+
+Alex: ビールが ほしい！ | I want beer! (too blunt!)
+Mika: おみせでは ていねいに！ | Be polite in a restaurant!
+Mika: ビールを ください。 | Beer, please.
+
+vocab: ください | kudasai | Please give me

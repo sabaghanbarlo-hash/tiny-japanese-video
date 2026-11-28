@@ -1,0 +1,11 @@
+title: Rainy day in Japan? Say this
+episode: 26
+format: practice
+scene: rainy
+weather: none
+
+Mika: あめですね。 | It's raining, isn't it.
+Alex: かさを もって います。 | I have an umbrella.
+Mika: よかった！ | Great!
+
+vocab: あめですね | ame desu ne | It's raining, isn't it

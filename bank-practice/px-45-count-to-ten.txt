@@ -1,0 +1,11 @@
+title: Count to ten in Japanese in 10 seconds
+episode: 45
+format: practice
+scene: classroom
+weather: none
+
+Alex: いち、に、さん、よん、ご。 | One, two, three, four, five.
+Mika: ろく、なな、はち、きゅう、じゅう。 | Six, seven, eight, nine, ten.
+Alex: できた！ | I did it!
+
+vocab: いち、に、さん | ichi, ni, san | One, two, three

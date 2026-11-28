@@ -1,0 +1,11 @@
+title: Say what you like in Japanese: cats!
+episode: 36
+format: practice
+scene: home
+weather: none
+
+Alex: ねこが すきです。 | I like cats.
+Mika: わたしも！ | Me too!
+Alex: かわいいですね！ | They're so cute!
+
+vocab: ねこが すきです | neko ga suki desu | I like cats
