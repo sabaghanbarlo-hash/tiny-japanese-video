@@ -1,0 +1,15 @@
+title: Hot or Cold Drink?
+cast: mika, alex
+episode: 54
+scene: street
+
+Alex: あたたかい コーヒーは どれですか。 | Which one is the hot coffee?
+Mika: あかい ボタンが あたたかいよ。 | The red button is hot.
+Alex: つめたいのは どれですか。 | Which one is the cold one?
+Mika: あおい ボタンです。 | The blue button.
+Alex: ありがとう。あたたかいのを おします。 | Thanks. I'll press the hot one.
+Mika: さむい ひは あたたかいのが いいね。 | On cold days, hot is best.
+
+vocab: あたたかい | atatakai | Warm / hot (for drinks)
+vocab: つめたい | tsumetai | Cold
+vocab: ボタン | botan | Button

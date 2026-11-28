@@ -1,0 +1,15 @@
+title: Happy New Year
+cast: mika, alex
+episode: 82
+scene: shrine
+
+Alex: あけまして おめでとうございます！ | Happy New Year!
+Mika: あけまして おめでとうございます。 | Happy New Year.
+Mika: ことしも よろしく おねがいします。 | Please treat me well this year too.
+Alex: こちらこそ よろしく おねがいします。 | Likewise.
+Mika: おみくじを ひきましょう。 | Let's draw a fortune.
+Alex: いいですね！ | Sounds good!
+
+vocab: あけまして おめでとうございます | akemashite omedetou gozaimasu | Happy New Year
+vocab: ことしも よろしく | kotoshi mo yoroshiku | Please treat me well this year too
+vocab: こちらこそ | kochira koso | Likewise

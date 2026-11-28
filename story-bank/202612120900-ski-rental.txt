@@ -1,0 +1,15 @@
+title: Ski Rental
+cast: mika, alex
+episode: 62
+scene: snow
+
+Alex: スキーを かりたいです。 | I want to rent skis.
+Mika: サイズは いくつですか。 | What size are you?
+Alex: にじゅうろくセンチです。 | 26 centimeters.
+Mika: ブーツも かりますか。 | Will you rent boots too?
+Alex: はい、おねがいします。 | Yes, please.
+Mika: ぜんぶで ごせんえんです。 | 5,000 yen in total.
+
+vocab: かりたいです | karitai desu | I want to rent
+vocab: サイズ | saizu | Size
+vocab: ぜんぶで | zenbu de | In total

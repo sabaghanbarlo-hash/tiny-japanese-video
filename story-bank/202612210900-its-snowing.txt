@@ -1,0 +1,15 @@
+title: It's Snowing!
+cast: mika, alex
+episode: 71
+scene: snow
+
+Alex: みて！ ゆきです！ | Look! It is snowing!
+Mika: ほんとうだ！ きれい！ | Really! So pretty!
+Alex: さむいですか。 | Are you cold?
+Mika: すこし さむいです。 | A little cold.
+Alex: マフラーを かしましょうか。 | Shall I lend you my scarf?
+Mika: ありがとう！ | Thank you!
+
+vocab: ゆき | yuki | Snow
+vocab: きれい | kirei | Pretty / beautiful
+vocab: マフラー | mafuraa | Scarf

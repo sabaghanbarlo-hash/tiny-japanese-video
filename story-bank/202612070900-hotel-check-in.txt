@@ -1,0 +1,15 @@
+title: Hotel Check-In
+cast: mika, alex
+episode: 57
+scene: home
+
+Alex: チェックインを おねがいします。 | Check-in, please.
+Mika: おなまえを おねがいします。 | Your name, please.
+Alex: アレックスです。よやくを して います。 | I'm Alex. I have a reservation.
+Mika: パスポートを おねがいします。 | Your passport, please.
+Alex: はい、どうぞ。 | Yes, here you go.
+Mika: ごゆっくり どうぞ。 | Please enjoy your stay.
+
+vocab: チェックイン | chekkuin | Check-in
+vocab: よやくを して います | yoyaku o shite imasu | I have a reservation
+vocab: パスポート | pasupooto | Passport

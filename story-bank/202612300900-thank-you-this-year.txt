@@ -1,0 +1,15 @@
+title: Thank You for This Year
+cast: mika, alex
+episode: 80
+scene: cafe
+
+Mika: ことしは ありがとうございました。 | Thank you for this year.
+Alex: こちらこそ ありがとうございました。 | Thank you too.
+Mika: よい おとしを！ | Have a good New Year!
+Alex: よい おとしを！ | Have a good New Year!
+Mika: らいねんも よろしく おねがいします。 | Please treat me well next year too.
+Alex: こちらこそ！ | Likewise!
+
+vocab: ことしは ありがとうございました | kotoshi wa arigatou gozaimashita | Thank you for this year
+vocab: よい おとしを | yoi otoshi o | Have a good New Year
+vocab: らいねん | rainen | Next year

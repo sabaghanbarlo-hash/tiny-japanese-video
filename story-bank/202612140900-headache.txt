@@ -1,0 +1,15 @@
+title: I Have a Headache
+cast: mika, alex
+episode: 64
+scene: store
+
+Alex: すみません、あたまが いたいです。 | Excuse me, I have a headache.
+Mika: これは どうですか。 | How about this one?
+Alex: いちにちに なんかい のみますか。 | How many times a day do I take it?
+Mika: さんかいです。 | Three times.
+Alex: ありがとうございます。 | Thank you.
+Mika: おだいじに。 | Take care.
+
+vocab: あたまが いたいです | atama ga itai desu | I have a headache
+vocab: くすり | kusuri | Medicine
+vocab: おだいじに | odaijini | Take care / get well soon

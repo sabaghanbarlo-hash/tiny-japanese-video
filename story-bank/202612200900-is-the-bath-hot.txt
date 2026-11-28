@@ -1,0 +1,15 @@
+title: Is the Bath Hot?
+cast: mika, alex
+episode: 70
+scene: onsen
+
+Alex: おふろは あついですか。 | Is the bath hot?
+Mika: ちょっと あついですが、きもちいいですよ。 | A little hot, but it feels good.
+Alex: タオルは どこですか。 | Where is the towel?
+Mika: ここに あります。 | It is here.
+Alex: ありがとうございます。 | Thank you.
+Mika: ゆっくり どうぞ。 | Take your time.
+
+vocab: あつい | atsui | Hot
+vocab: きもちいい | kimochi ii | Feels good
+vocab: タオル | taoru | Towel

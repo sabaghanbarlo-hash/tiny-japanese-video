@@ -1,0 +1,15 @@
+title: Getting an IC Card
+cast: mika, alex
+episode: 60
+scene: station
+
+Alex: すみません、ICカードを ください。 | Excuse me, an IC card, please.
+Mika: いくら チャージしますか。 | How much would you like to charge?
+Alex: ごせんえん おねがいします。 | 5,000 yen, please.
+Mika: はい、ごせんえんですね。 | Yes, 5,000 yen.
+Alex: ありがとうございます。 | Thank you.
+Mika: いってらっしゃい！ | Have a good trip!
+
+vocab: チャージ | chaaji | Charge / top up
+vocab: ごせんえん | gosen en | 5,000 yen
+vocab: いってらっしゃい | itterasshai | Have a good trip

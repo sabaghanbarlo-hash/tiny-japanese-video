@@ -1,0 +1,15 @@
+title: Do You Speak English?
+cast: mika, alex
+episode: 73
+scene: street
+
+Alex: すみません、えいごは はなせますか。 | Excuse me, can you speak English?
+Mika: すこし はなせます。 | I can speak a little.
+Alex: よかった！ | Great!
+Mika: ゆっくり はなしますね。 | I'll speak slowly.
+Alex: おねがいします。 | Please.
+Mika: なにが ひつようですか。 | What do you need?
+
+vocab: えいご | eigo | English
+vocab: すこし | sukoshi | A little
+vocab: はなせますか | hanasemasu ka | Can you speak?

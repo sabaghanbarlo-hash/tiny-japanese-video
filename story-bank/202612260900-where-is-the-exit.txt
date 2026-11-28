@@ -1,0 +1,15 @@
+title: Where Is the Exit?
+cast: mika, alex
+episode: 76
+scene: station
+
+Alex: すみません、でぐちは どこですか。 | Excuse me, where is the exit?
+Mika: まっすぐ いって、みぎです。 | Go straight, then right.
+Alex: まっすぐ、みぎ。 | Straight, right.
+Mika: はい、そうです。 | Yes, that is right.
+Alex: ありがとうございます。 | Thank you.
+Mika: いいえ。 | No problem.
+
+vocab: でぐち | deguchi | Exit
+vocab: まっすぐ | massugu | Straight
+vocab: みぎ | migi | Right

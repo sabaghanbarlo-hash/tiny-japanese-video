@@ -1,0 +1,15 @@
+title: Christmas Cake
+cast: mika, alex
+episode: 74
+scene: bakery
+
+Mika: メリークリスマス！ | Merry Christmas!
+Alex: メリークリスマス！ ケーキを かいましょう。 | Merry Christmas! Let's buy a cake.
+Mika: いちごの ケーキが いいな。 | I want a strawberry cake.
+Alex: にほんでは クリスマスに ケーキを たべますか。 | Do people in Japan eat cake at Christmas?
+Mika: はい、みんな たべます。 | Yes, everyone does.
+Alex: いいですね！ | That sounds great!
+
+vocab: メリークリスマス | merii kurisumasu | Merry Christmas
+vocab: ケーキ | keeki | Cake
+vocab: いちご | ichigo | Strawberry

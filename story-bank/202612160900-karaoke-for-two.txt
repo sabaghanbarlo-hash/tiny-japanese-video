@@ -1,0 +1,15 @@
+title: Karaoke for Two
+cast: mika, alex
+episode: 66
+scene: karaoke
+
+Alex: ふたりです。いちじかん おねがいします。 | Two people. One hour, please.
+Mika: ドリンクバーは つけますか。 | Would you like the drink bar?
+Alex: はい、おねがいします。 | Yes, please.
+Mika: にじゅうさんばんの へやです。 | Your room is number 23.
+Alex: ありがとうございます。 | Thank you.
+Mika: いってらっしゃい！ | Have fun!
+
+vocab: いちじかん | ichijikan | One hour
+vocab: ドリンクバー | dorinku baa | Drink bar
+vocab: へや | heya | Room
