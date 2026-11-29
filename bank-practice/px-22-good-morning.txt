@@ -1,0 +1,11 @@
+title: Say good morning in Japanese in 10 seconds
+episode: 22
+format: practice
+scene: classroom
+weather: none
+
+Mika: おはようございます！ | Good morning!
+Alex: おはよう ございます！ | Good morning!
+Mika: きょうも がんばりましょう！ | Let's do our best today too!
+
+vocab: おはようございます | ohayou gozaimasu | Good morning (polite)

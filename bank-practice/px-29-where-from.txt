@@ -1,0 +1,11 @@
+title: Where are you from? Say it in Japanese
+episode: 29
+format: practice
+scene: cafe
+weather: none
+
+Mika: どこから きましたか。 | Where did you come from?
+Alex: アメリカから きました。 | I'm from America.
+Mika: そうですか！ | I see!
+
+vocab: から きました | kara kimashita | I'm from ...

@@ -1,0 +1,11 @@
+title: Say let's go in Japanese in 10 seconds
+episode: 38
+format: practice
+scene: street
+weather: none
+
+Mika: じゃあ、いきましょう！ | Well then, let's go!
+Alex: はい、いきましょう！ | Yes, let's go!
+Mika: こっちです！ | This way!
+
+vocab: いきましょう | ikimashou | Let's go

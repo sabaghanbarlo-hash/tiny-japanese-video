@@ -1,0 +1,11 @@
+title: Alex said no to his teacher like this. Oops!
+episode: 37
+format: mistake
+scene: classroom
+weather: none
+
+Alex: ちがう！ | No! (too blunt!)
+Mika: せんせいには ていねいに！ | Be polite to your teacher!
+Mika: ちがいます。 | That's not right.
+
+vocab: ちがいます | chigaimasu | That's not right

@@ -1,0 +1,15 @@
+title: What Time Is Breakfast?
+cast: mika, alex
+episode: 58
+scene: home
+
+Alex: ちょうしょくは なんじからですか。 | What time does breakfast start?
+Mika: しちじからです。 | From 7 o'clock.
+Alex: なんじまでですか。 | Until what time?
+Mika: じゅうじまでです。 | Until 10 o'clock.
+Alex: ありがとうございます。 | Thank you.
+Mika: どういたしまして。 | You're welcome.
+
+vocab: ちょうしょく | choushoku | Breakfast
+vocab: なんじから | nanji kara | From what time
+vocab: なんじまで | nanji made | Until what time

@@ -1,0 +1,11 @@
+title: It is Alex's birthday! Say this in Japanese
+episode: 31
+format: practice
+scene: home
+weather: none
+
+Alex: きょうは たんじょうびです。 | Today is my birthday.
+Mika: おめでとう！ | Congratulations!
+Alex: ありがとう！ | Thank you!
+
+vocab: おめでとう | omedetou | Congratulations

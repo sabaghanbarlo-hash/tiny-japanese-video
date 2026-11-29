@@ -1,0 +1,11 @@
+title: Point and say this in a shop in Japan
+episode: 51
+format: practice
+scene: store
+weather: none
+
+Alex: これが ほしいです。 | I want this one.
+Mika: はい、ありがとうございます。 | Yes, thank you.
+Alex: いくらですか。 | How much is it?
+
+vocab: これが ほしいです | kore ga hoshii desu | I want this one

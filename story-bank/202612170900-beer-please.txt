@@ -1,0 +1,15 @@
+title: Beer, Please
+cast: mika, alex
+episode: 67
+scene: izakaya
+
+Alex: すみません！ とりあえず ビールを ふたつ ください。 | Excuse me! Two beers to start, please.
+Mika: はい、すぐに おもちします。 | Yes, I'll bring them right away.
+Alex: えだまめも おねがいします。 | Edamame too, please.
+Mika: はい、かしこまりました。 | Certainly.
+Mika: ビールです。ごゆっくり どうぞ。 | Here are your beers. Enjoy.
+Alex: かんぱい！ | Cheers!
+
+vocab: とりあえず | toriaezu | For now / to start with
+vocab: えだまめ | edamame | Edamame
+vocab: かんぱい | kanpai | Cheers

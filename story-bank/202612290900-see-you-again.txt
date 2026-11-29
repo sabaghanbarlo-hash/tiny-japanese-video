@@ -1,0 +1,15 @@
+title: See You Again
+cast: mika, alex
+episode: 79
+scene: cafe
+
+Alex: きょうは ありがとう。 | Thank you for today.
+Mika: こちらこそ。 | Thank you too.
+Alex: また あした！ | See you tomorrow!
+Mika: うん、またね！ | Yeah, see you!
+Alex: げんきでね。 | Take care.
+Mika: アレックスも ね！ | You too, Alex!
+
+vocab: またね | matane | See you (casual)
+vocab: また あした | mata ashita | See you tomorrow
+vocab: げんきでね | genki de ne | Take care

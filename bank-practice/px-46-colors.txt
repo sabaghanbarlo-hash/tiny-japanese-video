@@ -1,0 +1,11 @@
+title: Say colors in Japanese in 10 seconds
+episode: 46
+format: practice
+scene: classroom
+weather: none
+
+Mika: これは なにいろですか。 | What color is this?
+Alex: あかです。 | It's red.
+Mika: あたり！ | Correct!
+
+vocab: あか | aka | Red

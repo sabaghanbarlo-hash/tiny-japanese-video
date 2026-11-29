@@ -1,0 +1,11 @@
+title: Need the menu? Say this in Japan
+episode: 37
+format: practice
+scene: restaurant
+weather: none
+
+Alex: メニューを ください。 | The menu, please.
+Mika: はい、どうぞ。 | Yes, here you go.
+Alex: ありがとうございます。 | Thank you.
+
+vocab: メニューを ください | menyuu o kudasai | The menu, please

@@ -1,0 +1,11 @@
+title: First time in Japan? Say this to everyone
+episode: 30
+format: practice
+scene: airport
+weather: none
+
+Alex: にほんは はじめてです。 | It's my first time in Japan.
+Mika: ようこそ！ | Welcome!
+Alex: よろしく おねがいします。 | Nice to meet you.
+
+vocab: はじめてです | hajimete desu | It's my first time

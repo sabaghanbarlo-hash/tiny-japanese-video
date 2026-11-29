@@ -1,0 +1,11 @@
+title: Alex said he was hungry like this. Oops!
+episode: 50
+format: mistake
+scene: restaurant
+weather: none
+
+Alex: おなかが いっぱいです！ | My stomach is full!
+Mika: ええ！？ さっき たべなかった？ | What?! Didn't you just say you were starving?
+Mika: おなかが すきました、だよ。 | It's onaka ga sukimashita.
+
+vocab: おなかが すきました | onaka ga sukimashita | I'm hungry

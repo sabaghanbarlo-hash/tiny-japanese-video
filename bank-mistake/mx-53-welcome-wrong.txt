@@ -1,0 +1,11 @@
+title: Alex walked into a shop and said this. Oops!
+episode: 53
+format: mistake
+scene: store
+weather: none
+
+Alex: いらっしゃいませ！ | Welcome!
+Mika: それは おみせの ひとの ことばだよ！ | That's what shop staff say!
+Mika: こんにちは、で いいよ。 | Just say konnichiwa.
+
+vocab: いらっしゃいませ | irasshaimase | Welcome (said by shop staff)

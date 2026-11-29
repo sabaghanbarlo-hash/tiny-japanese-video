@@ -1,0 +1,11 @@
+title: Alex said this about the food. Never do it!
+episode: 29
+format: mistake
+scene: restaurant
+weather: none
+
+Alex: ちょっと まずいです。 | It's kind of nasty.
+Mika: えっ！？ しっ！ | What?! Shh!
+Mika: ごちそうさま。 おいしかったです。 | Thank you for the meal. It was delicious.
+
+vocab: おいしかったです | oishikatta desu | It was delicious

@@ -1,0 +1,11 @@
+title: Alex said 600 yen like this. Wrong!
+episode: 33
+format: mistake
+scene: store
+weather: none
+
+Alex: ろくひゃくえんです！ | Rokuhyaku yen!
+Mika: ろくひゃく？ ちがうよ！ | Rokuhyaku? No!
+Mika: ろっぴゃくえんです。 | 600 yen.
+
+vocab: ろっぴゃくえん | roppyaku en | 600 yen

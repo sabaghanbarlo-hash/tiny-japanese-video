@@ -1,0 +1,11 @@
+title: Alex said April like this. Wrong!
+episode: 48
+format: mistake
+scene: classroom
+weather: none
+
+Alex: よんがつに さくらを みます！ | I'll see cherry blossoms in yon-gatsu!
+Mika: よんがつ？ ちがうよ！ | Yon-gatsu? No!
+Mika: しがつに さくらを みます。 | I'll see cherry blossoms in April.
+
+vocab: しがつ | shigatsu | April

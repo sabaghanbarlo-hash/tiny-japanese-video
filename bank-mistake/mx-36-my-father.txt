@@ -1,0 +1,11 @@
+title: Alex talked about his dad like this. Oops!
+episode: 36
+format: mistake
+scene: home
+weather: none
+
+Alex: わたしの おとうさんは かいしゃいんです。 | My father (honorific) is an office worker.
+Mika: じぶんの かぞくには「ちち」だよ。 | For your own family, say 'chichi'.
+Mika: わたしの ちちは かいしゃいんです。 | My father is an office worker.
+
+vocab: ちち | chichi | My father

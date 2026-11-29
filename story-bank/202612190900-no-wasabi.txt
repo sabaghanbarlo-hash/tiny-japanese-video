@@ -1,0 +1,15 @@
+title: No Wasabi, Please
+cast: mika, alex
+episode: 69
+scene: sushi
+
+Alex: わさびぬきで おねがいします。 | No wasabi, please.
+Mika: はい、わかりました。 | Yes, understood.
+Alex: これは なんですか。 | What is this?
+Mika: たまごです。 | It is egg.
+Alex: たまごは すきです！ | I like egg!
+Mika: どうぞ。 | Here you go.
+
+vocab: わさびぬき | wasabi nuki | Without wasabi
+vocab: たまご | tamago | Egg
+vocab: すき | suki | Like

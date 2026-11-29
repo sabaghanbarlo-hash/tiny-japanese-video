@@ -1,0 +1,11 @@
+title: Cheer your friend on in Japanese
+episode: 44
+format: practice
+scene: classroom
+weather: none
+
+Mika: あしたは テストです。 | Tomorrow is the test.
+Alex: がんばって！ | Good luck!
+Mika: ありがとう！ | Thank you!
+
+vocab: がんばって | ganbatte | Good luck / do your best

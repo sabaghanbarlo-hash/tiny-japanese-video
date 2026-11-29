@@ -1,0 +1,11 @@
+title: Alex is full! Say this in Japanese
+episode: 23
+format: practice
+scene: restaurant
+weather: none
+
+Mika: もっと どうですか。 | Would you like some more?
+Alex: もう おなかいっぱいです。 | I'm already full.
+Mika: そうですか！ | I see!
+
+vocab: おなかいっぱいです | onaka ippai desu | I'm full

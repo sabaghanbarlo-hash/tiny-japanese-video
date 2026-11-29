@@ -1,0 +1,11 @@
+title: Take a photo together! Say this in Japanese
+episode: 48
+format: practice
+scene: sakura
+weather: none
+
+Alex: しゃしんを とりましょう。 | Let's take a photo.
+Mika: いいですね！ | Sounds good!
+Alex: はい、チーズ！ | Say cheese!
+
+vocab: しゃしんを とりましょう | shashin o torimashou | Let's take a photo

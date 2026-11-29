@@ -1,0 +1,15 @@
+title: Fortune Slip
+cast: mika, alex
+episode: 83
+scene: shrine
+
+Alex: おみくじを ひきたいです。 | I want to draw a fortune.
+Mika: ひゃくえんです。 | 100 yen.
+Alex: だいきち！ | Great luck!
+Mika: すごい！ | Wow!
+Alex: これは どういう いみですか。 | What does this mean?
+Mika: いちばん いい うんです。 | It is the best luck.
+
+vocab: おみくじ | omikuji | Fortune slip
+vocab: だいきち | daikichi | Great luck
+vocab: うん | un | Luck

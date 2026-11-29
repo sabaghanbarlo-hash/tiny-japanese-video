@@ -1,0 +1,11 @@
+title: Alex said yes to everything. Big mistake!
+episode: 28
+format: mistake
+scene: classroom
+weather: none
+
+Alex: はい、はい、はい。 | Yes, yes, yes. (he understands nothing)
+Mika: ほんとうに わかって いる？ | Do you really understand?
+Mika: わからない ときは、わかりません、だよ。 | When you don't understand, say wakarimasen.
+
+vocab: わかりません | wakarimasen | I don't understand

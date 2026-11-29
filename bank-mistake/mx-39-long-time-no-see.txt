@@ -1,0 +1,11 @@
+title: Alex said long time no see like this. Oops!
+episode: 39
+format: mistake
+scene: cafe
+weather: none
+
+Alex: ひさしぶり！ | Long time no see!
+Mika: きのう あったよ！ | We met yesterday!
+Mika: おはよう、だよ。 | It's just ohayou.
+
+vocab: ひさしぶり | hisashiburi | Long time no see

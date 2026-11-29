@@ -1,0 +1,15 @@
+title: What Is Otoshidama?
+cast: mika, alex
+episode: 81
+scene: home
+
+Alex: おとしだまって なんですか。 | What is otoshidama?
+Mika: おしょうがつに こどもが もらう おかねです。 | It is money kids get at New Year.
+Alex: いくらですか。 | How much?
+Mika: ごせんえんぐらいです。 | About 5,000 yen.
+Alex: いいですね！ | That sounds great!
+Mika: こどもは うれしいよ。 | Kids are happy.
+
+vocab: おとしだま | otoshidama | New Year's money gift
+vocab: おしょうがつ | oshougatsu | New Year
+vocab: こども | kodomo | Child

@@ -1,0 +1,15 @@
+title: Shinkansen Seat
+cast: mika, alex
+episode: 61
+scene: station
+
+Alex: しんかんせんの きっぷを ください。 | A bullet train ticket, please.
+Mika: していせきですか。じゆうせきですか。 | Reserved seat or non-reserved?
+Alex: していせきを おねがいします。 | Reserved, please.
+Mika: まどがわと つうろがわが あります。 | Window side or aisle side.
+Alex: まどがわを おねがいします。 | Window side, please.
+Mika: はい、どうぞ。 | Yes, here you go.
+
+vocab: していせき | shiteiseki | Reserved seat
+vocab: まどがわ | madogawa | Window side
+vocab: つうろがわ | tsuurogawa | Aisle side

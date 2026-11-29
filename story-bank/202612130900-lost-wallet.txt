@@ -1,0 +1,15 @@
+title: I Lost My Wallet
+cast: mika, alex
+episode: 63
+scene: street
+
+Alex: すみません、さいふを なくしました。 | Excuse me, I lost my wallet.
+Mika: こうばんは あそこです。 | The police box is over there.
+Alex: ありがとうございます。 | Thank you.
+Mika: いっしょに いきましょう。 | Let's go together.
+Alex: たすかります。 | That's a big help.
+Mika: だいじょうぶ！ | It will be okay!
+
+vocab: さいふを なくしました | saifu o nakushimashita | I lost my wallet
+vocab: こうばん | kouban | Police box
+vocab: たすかります | tasukarimasu | That's a big help

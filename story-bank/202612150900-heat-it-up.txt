@@ -1,0 +1,15 @@
+title: Heat It Up, Please
+cast: mika, alex
+episode: 65
+scene: store
+
+Alex: これを おねがいします。 | This one, please.
+Mika: あたためますか。 | Shall I heat it up?
+Alex: はい、おねがいします。 | Yes, please.
+Mika: ごひゃくえんです。 | 500 yen.
+Alex: スプーンも ください。 | A spoon too, please.
+Mika: はい、どうぞ。 | Yes, here you go.
+
+vocab: あたためますか | atatamemasu ka | Shall I heat it up?
+vocab: スプーン | supuun | Spoon
+vocab: ください | kudasai | Please give me

@@ -1,0 +1,11 @@
+title: Alex is sleepy. Say this in Japanese
+episode: 39
+format: practice
+scene: home
+weather: none
+
+Alex: ねむいです。 | I'm sleepy.
+Mika: もう ねましょう。 | Let's go to bed.
+Alex: おやすみなさい。 | Good night.
+
+vocab: ねむいです | nemui desu | I'm sleepy

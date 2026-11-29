@@ -1,0 +1,15 @@
+title: Taxi: To This Address
+cast: mika, alex
+episode: 59
+scene: street
+
+Alex: このじゅうしょへ おねがいします。 | To this address, please.
+Mika: はい、わかりました。 | Yes, understood.
+Alex: なんぷんぐらい かかりますか。 | About how many minutes will it take?
+Mika: じゅっぷんぐらいです。 | About ten minutes.
+Alex: いくらぐらいですか。 | About how much is it?
+Mika: せんごひゃくえんぐらいです。 | About 1,500 yen.
+
+vocab: へ おねがいします | e onegaishimasu | To ... please
+vocab: なんぷん ぐらい | nanpun gurai | About how many minutes
+vocab: いくら ぐらい | ikura gurai | About how much

@@ -1,0 +1,11 @@
+title: Alex asked the price like this. Oops!
+episode: 44
+format: mistake
+scene: store
+weather: none
+
+Alex: いくつですか！ | How many is it!
+Mika: ねだんは「いくら」だよ！ | For price, say 'ikura'!
+Mika: いくらですか。 | How much is it?
+
+vocab: いくら | ikura | How much

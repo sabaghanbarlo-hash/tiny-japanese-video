@@ -1,0 +1,15 @@
+title: Year-End Party
+cast: mika, alex
+episode: 77
+scene: izakaya
+
+Alex: ぼうねんかいは いつですか。 | When is the year-end party?
+Mika: にじゅうはちにちです。 | It is on the 28th.
+Alex: なんじからですか。 | From what time?
+Mika: ろくじからです。 | From 6 o'clock.
+Alex: たのしみです！ | I'm looking forward to it!
+Mika: わたしも！ | Me too!
+
+vocab: ぼうねんかい | bounenkai | Year-end party
+vocab: いつ | itsu | When
+vocab: たのしみです | tanoshimi desu | I'm looking forward to it

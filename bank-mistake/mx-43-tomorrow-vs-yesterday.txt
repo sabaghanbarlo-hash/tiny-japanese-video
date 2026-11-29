@@ -1,0 +1,11 @@
+title: Alex said tomorrow like this. Oops!
+episode: 43
+format: mistake
+scene: station
+weather: none
+
+Alex: きのう いきます！ | I'll go yesterday!
+Mika: きのう？ それは あした でしょ！ | Yesterday? You mean tomorrow!
+Mika: あした いきます。 | I'll go tomorrow.
+
+vocab: あした | ashita | Tomorrow

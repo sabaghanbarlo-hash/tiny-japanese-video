@@ -1,0 +1,11 @@
+title: Alex asked for cake like this. Oops!
+episode: 31
+format: mistake
+scene: bakery
+weather: none
+
+Alex: ケーキを ひとり ください。 | One-person cake, please.
+Mika: ケーキは ひとじゃ ないよ！ | A cake isn't a person!
+Mika: ケーキを ひとつ ください。 | One cake, please.
+
+vocab: ひとつ | hitotsu | One (thing)

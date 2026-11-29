@@ -1,0 +1,15 @@
+title: Extra Noodles
+cast: mika, alex
+episode: 68
+scene: ramen
+
+Alex: かえだま、おねがいします。 | Extra noodles, please.
+Mika: はい、かたさは どうしますか。 | Yes, how firm would you like them?
+Alex: かために してください。 | Firm, please.
+Mika: はい、すぐに。 | Right away.
+Mika: おまたせしました。 | Sorry to keep you waiting.
+Alex: おいしい！ | Delicious!
+
+vocab: かえだま | kaedama | Extra noodles
+vocab: かため | katame | Firm
+vocab: おまたせしました | omatase shimashita | Sorry to keep you waiting

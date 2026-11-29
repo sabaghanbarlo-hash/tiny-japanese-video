@@ -1,0 +1,11 @@
+title: Alex said the tea is cold like this. Wrong!
+episode: 40
+format: mistake
+scene: cafe
+weather: none
+
+Alex: このおちゃは さむいです！ | This tea is samui!
+Mika: ものは「さむい」じゃ ないよ！ | Things aren't 'samui'!
+Mika: つめたいです。 | It is cold.
+
+vocab: つめたい | tsumetai | Cold (to the touch)

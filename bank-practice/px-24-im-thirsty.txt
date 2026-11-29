@@ -1,0 +1,11 @@
+title: Alex is so thirsty. Say this in Japanese
+episode: 24
+format: practice
+scene: park
+weather: none
+
+Alex: のどが かわきました。 | I'm thirsty.
+Mika: みずを どうぞ。 | Here's some water.
+Alex: ありがとう！ | Thank you!
+
+vocab: のどが かわきました | nodo ga kawakimashita | I'm thirsty

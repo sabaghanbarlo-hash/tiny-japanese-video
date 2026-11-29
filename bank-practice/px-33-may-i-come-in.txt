@@ -1,0 +1,11 @@
+title: Knock first! Say this at any door in Japan
+episode: 33
+format: practice
+scene: classroom
+weather: none
+
+Alex: しつれいします。 | Excuse me, may I come in?
+Mika: どうぞ、はいって ください。 | Please, come in.
+Alex: ありがとうございます。 | Thank you.
+
+vocab: しつれいします | shitsurei shimasu | Excuse me (entering)

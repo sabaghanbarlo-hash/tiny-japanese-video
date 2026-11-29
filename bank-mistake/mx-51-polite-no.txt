@@ -1,0 +1,11 @@
+title: Mika said this and Alex missed the hint!
+episode: 51
+format: mistake
+scene: street
+weather: none
+
+Alex: いっしょに ごはん どうですか。 | Want to eat together?
+Mika: ちょっと… | Well... (that's a polite no!)
+Alex: じゃあ、ちょっと たべましょう！ | Then let's eat a little!
+
+vocab: ちょっと… | chotto | A polite way to say no

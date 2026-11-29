@@ -1,0 +1,11 @@
+title: Alex said 300 yen like this. Wrong!
+episode: 32
+format: mistake
+scene: store
+weather: none
+
+Alex: さんひゃくえんです！ | Sanhyaku yen!
+Mika: さんひゃく？ ちがうよ！ | Sanhyaku? No!
+Mika: さんびゃくえんです。 | 300 yen.
+
+vocab: さんびゃくえん | sanbyaku en | 300 yen

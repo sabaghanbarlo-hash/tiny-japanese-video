@@ -1,0 +1,11 @@
+title: Alex asked for water like this. Rude!
+episode: 45
+format: mistake
+scene: restaurant
+weather: none
+
+Alex: みず ちょうだい！ | Gimme water!
+Mika: ともだちじゃ ないよ！ | They're not your friend!
+Mika: みずを ください。 | Water, please.
+
+vocab: みずを ください | mizu o kudasai | Water, please

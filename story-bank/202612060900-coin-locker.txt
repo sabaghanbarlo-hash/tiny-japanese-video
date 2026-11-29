@@ -1,0 +1,15 @@
+title: Coin Locker
+cast: mika, alex
+episode: 56
+scene: station
+
+Alex: すみません、コインロッカーは どこですか。 | Excuse me, where are the coin lockers?
+Mika: あの かどです。 | At that corner.
+Alex: おおきい にもつも はいりますか。 | Does a big bag fit?
+Mika: おおきい ロッカーも ありますよ。 | There are big lockers too.
+Alex: いくらですか。 | How much is it?
+Mika: さんびゃくえんです。 | 300 yen.
+
+vocab: コインロッカー | koin rokkaa | Coin locker
+vocab: にもつ | nimotsu | Luggage
+vocab: おおきい | ookii | Big

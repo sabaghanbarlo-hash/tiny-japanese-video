@@ -1,0 +1,11 @@
+title: Alex talked about his mom like this. Oops!
+episode: 35
+format: mistake
+scene: home
+weather: none
+
+Alex: わたしの おかあさんは せんせいです。 | My mother (honorific) is a teacher.
+Mika: じぶんの かぞくには「はは」だよ。 | For your own family, say 'haha'.
+Mika: わたしの ははは せんせいです。 | My mother is a teacher.
+
+vocab: はは | haha | My mother

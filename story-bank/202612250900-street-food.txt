@@ -1,0 +1,15 @@
+title: What Is This?
+cast: mika, alex
+episode: 75
+scene: matsuri
+
+Alex: すみません、これは なんですか。 | Excuse me, what is this?
+Mika: ぎゅうにくの コロッケです。 | It is a beef croquette.
+Alex: ひとつ ください。 | One, please.
+Mika: ひゃくごじゅうえんです。 | 150 yen.
+Alex: あつい！ | Hot!
+Mika: きを つけて ください。 | Please be careful.
+
+vocab: なんですか | nan desu ka | What is it?
+vocab: ひとつ ください | hitotsu kudasai | One, please
+vocab: きを つけて | ki o tsukete | Be careful

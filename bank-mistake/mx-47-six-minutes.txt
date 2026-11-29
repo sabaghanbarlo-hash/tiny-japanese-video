@@ -1,0 +1,11 @@
+title: Alex said 6 minutes like this. Wrong!
+episode: 47
+format: mistake
+scene: station
+weather: none
+
+Alex: ろくふん かかります！ | It takes roku-fun!
+Mika: ろくふん？ ちがうよ！ | Roku-fun? No!
+Mika: ろっぷん かかります。 | It takes 6 minutes.
+
+vocab: ろっぷん | roppun | 6 minutes

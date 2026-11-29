@@ -1,0 +1,11 @@
+title: Say me too in Japanese in 10 seconds
+episode: 42
+format: practice
+scene: cafe
+weather: none
+
+Mika: コーヒーが すきです。 | I like coffee.
+Alex: わたしも！ | Me too!
+Mika: いっしょに のみましょう！ | Let's drink some together!
+
+vocab: わたしも | watashi mo | Me too

@@ -1,0 +1,11 @@
+title: Alex said 800 yen like this. Wrong!
+episode: 34
+format: mistake
+scene: store
+weather: none
+
+Alex: はちひゃくえんです！ | Hachihyaku yen!
+Mika: はちひゃく？ ちがうよ！ | Hachihyaku? No!
+Mika: はっぴゃくえんです。 | 800 yen.
+
+vocab: はっぴゃくえん | happyaku en | 800 yen

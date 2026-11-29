@@ -1,0 +1,15 @@
+title: How Far Is It?
+cast: mika, alex
+episode: 78
+scene: street
+
+Alex: そこまで どのぐらいですか。 | About how far is it from here?
+Mika: あるいて ごふんぐらいです。 | About five minutes on foot.
+Alex: ひだりですか。 | Is it on the left?
+Mika: いいえ、みぎです。 | No, on the right.
+Alex: ありがとうございます。 | Thank you.
+Mika: きを つけて！ | Take care!
+
+vocab: どのぐらい | dono gurai | About how long / far
+vocab: あるいて | aruite | On foot
+vocab: ひだり | hidari | Left

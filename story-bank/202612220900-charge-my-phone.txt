@@ -1,0 +1,15 @@
+title: Can I Charge My Phone?
+cast: mika, alex
+episode: 72
+scene: cafe
+
+Alex: すみません、ここで じゅうでん できますか。 | Excuse me, can I charge here?
+Mika: はい、あそこの コンセントを どうぞ。 | Yes, please use the outlet over there.
+Alex: ありがとうございます。 | Thank you.
+Mika: ケーブルは ありますか。 | Do you have a cable?
+Alex: はい、もって います。 | Yes, I have one.
+Mika: よかった！ | Great!
+
+vocab: じゅうでん | juuden | Charging
+vocab: コンセント | konsento | Power outlet
+vocab: もって います | motte imasu | I have (it)

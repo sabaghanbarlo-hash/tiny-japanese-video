@@ -1,0 +1,11 @@
+title: Did not catch it? Say this in Japanese
+episode: 35
+format: practice
+scene: classroom
+weather: none
+
+Alex: もう いちど おねがいします。 | Once more, please.
+Mika: はい、ゆっくり いいますね。 | Sure, I'll say it slowly.
+Alex: ありがとう！ | Thank you!
+
+vocab: もう いちど おねがいします | mou ichido onegaishimasu | Once more, please

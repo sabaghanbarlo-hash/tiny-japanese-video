@@ -1,0 +1,15 @@
+title: Hand Warmers
+cast: mika, alex
+episode: 55
+scene: store
+
+Alex: すみません、カイロは どこですか。 | Excuse me, where are the hand warmers?
+Mika: あちらです。 | Over there.
+Alex: いくらですか。 | How much is it?
+Mika: ひゃくえんです。 | 100 yen.
+Alex: これを ください。 | This one, please.
+Mika: ありがとうございます。 | Thank you.
+
+vocab: カイロ | kairo | Hand warmer
+vocab: あちら | achira | Over there
+vocab: いくらですか | ikura desu ka | How much is it?

@@ -1,0 +1,11 @@
+title: Ask the time in Japanese in 10 seconds
+episode: 27
+format: practice
+scene: station
+weather: none
+
+Alex: いま なんじですか。 | What time is it now?
+Mika: さんじです。 | It's 3 o'clock.
+Alex: ありがとう！ | Thank you!
+
+vocab: いま なんじですか | ima nanji desu ka | What time is it now?
