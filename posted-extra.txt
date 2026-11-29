@@ -37,3 +37,4 @@ mx-19-change-trains
 px-16-pay-by-card
 mx-20-table-for-two
 mx-21-free-seat
+px-17-no-bag
