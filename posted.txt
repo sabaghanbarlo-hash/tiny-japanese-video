@@ -90,3 +90,4 @@ mx-19-change-trains
 px-16-pay-by-card
 mx-20-table-for-two
 202611241802-fork-please
+mx-21-free-seat
