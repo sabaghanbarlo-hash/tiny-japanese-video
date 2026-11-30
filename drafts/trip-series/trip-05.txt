@@ -1,0 +1,18 @@
+title: Japan Trip: The Hotel Room
+cast: mika, alex
+episode: 5
+scene: apartment
+
+Alex: ミカ、エアコンは どう つかいますか。 | Mika, how do I use the air conditioner?
+Mika: この ボタンを おして。 | Press this button.
+Alex: さむい！ | It's cold!
+Mika: じゃあ、おんどを あげて。 | Then turn the temperature up.
+Alex: あたたかく なりました。 | It got warm.
+Mika: おやすみなさい。 | Good night.
+Alex: おやすみ。あした、どこへ いく？ | Good night. Where are we going tomorrow?
+Mika: あしたは…ひみつ！ | Tomorrow... it's a secret!
+
+vocab: エアコン | eakon | Air conditioner
+vocab: ボタン | botan | Button
+vocab: あたたかく なりました | atatakaku narimashita | It got warm
+vocab: おやすみなさい | oyasumi nasai | Good night
