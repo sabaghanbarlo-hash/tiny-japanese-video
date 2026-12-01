@@ -1,0 +1,44 @@
+name: Preview animation (renders only, never posts)
+
+# Renders one script twice, without and with the extra animation (TINY_FX=1), and attaches both videos to the run.
+# Nothing is committed, queued or posted.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Story script to render"
+        default: "drafts/fx-preview/trip-02.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: System dependencies
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/mono-official-stable.list
+          for i in 1 2 3; do
+            sudo timeout 120 apt-get update -y -o Acquire::Retries=3 || true
+            sudo timeout 240 apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk && break
+            sleep 10
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Render without and with the extra animation
+        env:
+          SCRIPT: ${{ github.event.inputs.script }}
+        run: |
+          mkdir -p preview/before preview/after
+          python story.py "$SCRIPT" -o preview/before
+          TINY_FX=1 python story.py "$SCRIPT" -o preview/after
+      - uses: actions/upload-artifact@v4
+        with:
+          name: animation-preview
+          path: preview
