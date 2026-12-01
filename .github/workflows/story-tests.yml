@@ -32,6 +32,10 @@ jobs:
           python story.py story-examples/02-at-the-cafe.txt -o /tmp/smoke --dummy-audio
           ffprobe -v error -show_entries stream=codec_name,width,height,duration -of default=nw=1 /tmp/smoke/01-at-the-cafe-plain.mp4
           test -s /tmp/smoke/01-at-the-cafe-plain.jpg
+      - name: Smoke render with the extra animation ON (TINY_FX=1, tones instead of voices)
+        run: |
+          TINY_FX=1 python story.py drafts/fx-preview/trip-02.txt -o /tmp/smoke_fx --dummy-audio --preview /tmp/smoke_fx/frames
+          ffprobe -v error -show_entries stream=codec_name,width,height,duration -of default=nw=1 /tmp/smoke_fx/trip-02.mp4
       - name: Real voices render (needs internet, uses the free Edge voices)
         run: |
           python story.py story-examples/01-at-the-cafe-plain.txt -o /tmp/real --preview /tmp/real/frames
@@ -43,3 +47,4 @@ jobs:
           path: |
             /tmp/real
             /tmp/smoke
+            /tmp/smoke_fx
