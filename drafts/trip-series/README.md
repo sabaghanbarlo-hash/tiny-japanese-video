@@ -8,4 +8,4 @@ These files are in `drafts/`, so nothing picks them up. To post them: move the p
 date-prefixed file-name pattern (e.g. `202612100900-trip-01.txt`) so they go out one per day in order.
 
 **Untested:** the scripts are plain dialogue (the studio directs them automatically) but have not been rendered yet. Saba should
-review the Japanese before they go live. Run one with Actions -> Generate videos (post=false) to see how it renders.
+review the Japanese before they go live. To see one rendered first, use the "Preview animation" workflow (added by the animation PR): it renders only and never posts or queues anything.
