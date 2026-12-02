@@ -252,6 +252,7 @@ def build(script, tmp, dummy=False, sections=("story", "vocab", "grammar", "quiz
     return segs, mix, cues, skipped, t
 
 def render(script, outdir, stem, dummy=False, preview=None, sections=("story", "vocab", "grammar", "quiz"), max_quiz=1, no_video=False):
+    FX.set_for(stem)
     os.makedirs(outdir, exist_ok=True)
     tmp = os.path.join(outdir, ".tmp"); os.makedirs(tmp, exist_ok=True)
     segs, mix, cues, skipped, total = build(script, tmp, dummy, sections, max_quiz)
