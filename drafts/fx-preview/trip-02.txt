@@ -1,0 +1,18 @@
+title: Japan Trip: I Lost My Ticket
+cast: mika, alex
+episode: 2
+scene: train station
+
+Alex: きっぷを なくしました！ | I lost my ticket!
+Mika: おちついて。ポケットを みて。 | Calm down. Check your pockets.
+Alex: ポケットには ありません。 | It's not in my pocket.
+Mika: かばんの なかは？ | What about inside your bag?
+Alex: あっ、ありました！ | Oh, I found it!
+Mika: よかったね。 | Good.
+Alex: ありがとう。おなかが すきました。 | Thanks. I'm hungry.
+Mika: じゃあ、ラーメンを たべましょう。 | Then let's eat ramen.
+
+vocab: なくしました | nakushimashita | I lost it
+vocab: かばん | kaban | Bag
+vocab: ありました | arimashita | I found it / here it is
+vocab: おなかが すきました | onaka ga sukimashita | I'm hungry

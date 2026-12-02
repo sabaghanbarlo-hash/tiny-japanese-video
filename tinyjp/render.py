@@ -9,6 +9,7 @@ from .srt import write_srt
 
 from .fonts import font
 from . import acting, scenes as SC, rig
+from . import fx as FX
 
 def wrap(d, text, f, maxw):
     """Wrap on spaces (English, romaji); Japanese without spaces wraps between characters."""
@@ -101,8 +102,11 @@ def f_title(seg, t, meta):
     return img
 
 def f_story(seg, t, meta):
-    img = SC.background(seg["place"]); stage = seg["stage"]; d = ImageDraw.Draw(img, "RGBA"); brand_tag(d)
-    pill(d, W // 2, 330, seg["place"].title(), (255, 255, 255, 190), fg=NAVY, size=30)
+    img = SC.background(seg["place"]); stage = seg["stage"]; d = ImageDraw.Draw(img, "RGBA")
+    if FX.ON: FX.motes(img, t)
+    else:
+        brand_tag(d); pill(d, W // 2, 330, seg["place"].title(), (255, 255, 255, 190), fg=NAVY, size=30)
+    heads = {}
     poses = {n: stage.pose(n, t) for n in stage.names}
     for n in sorted(stage.names, key=lambda k: poses[k]["lane"]):
         P = poses[n]
@@ -110,10 +114,17 @@ def f_story(seg, t, meta):
         sp = n == seg.get("speaker")
         spr = rig.draw(n, dict(P, mouth=seg["mouth"](t) if sp else 0.0, t=t))
         sc = SC.scale_of(seg["place"]) * (1.0 + P["lane"] * 0.0009)
-        spr = spr.resize((int(spr.width * sc), int(spr.height * sc)), Image.BILINEAR)
+        br = FX.breath(t, n) if FX.ON else 1.0
+        spr = spr.resize((int(spr.width * sc), int(spr.height * sc * br)), Image.BILINEAR)
         feet = SC.floor_of(seg["place"]) + P["lane"] * 0.55
         d.ellipse((P["x"] - 150 * sc, feet - 16, P["x"] + 150 * sc, feet + 16), fill=(40, 44, 78, 58))   # contact shadow
-        img.paste(spr, (int(P["x"] - rig.CX * sc), int(feet - rig.FY * sc)), spr)
+        img.paste(spr, (int(P["x"] - rig.CX * sc), int(feet - rig.FY * sc * br)), spr)
+        if FX.ON: heads[n] = (P["x"], int(feet - rig.FY * sc * br) + (spr.getbbox() or (0, 0, 0, 0))[1])
+    if FX.ON:
+        FX.emotes(img, seg, poses, heads, t)
+        img = FX.camera(img, seg, poses, t)
+        d = ImageDraw.Draw(img, "RGBA"); brand_tag(d)
+        pill(d, W // 2, 330, seg["place"].title(), (255, 255, 255, 190), fg=NAVY, size=30)
     if seg.get("speaker"):
         d = ImageDraw.Draw(img, "RGBA")
         d.rounded_rectangle((60, 1240, W - 60, SAFE_BOTTOM + 20), radius=48, fill=(255, 255, 255, 235))
