@@ -1,0 +1,32 @@
+format: story
+title: Japan Trip: I Lost My Ticket
+cast: Mika, Alex
+episode: 64
+scene: train station
+cover: Lost My Ticket
+
+@scene train station
+> Alex enters left
+& Mika enters left
+> Alex looks worried
+Alex: きっぷを なくしました！ | I lost my ticket!
+> Mika looks surprised
+Mika: おちついて。ポケットを みて。 | Calm down. Check your pockets.
+> Alex looks confused
+Alex: ポケットには ありません。 | It's not in my pocket.
+Mika: かばんの なかは？ | What about inside your bag?
+> Alex picks up the bag
+> Alex looks excited
+Alex: あっ、ありました！ | Oh, I found it!
+> Alex puts away the bag
+> Alex holds the ticket
+> Mika looks happy
+Mika: よかったね。 | Good for you.
+Alex: ありがとう。おなかが すきました。 | Thanks. I'm hungry.
+> Mika cheers
+Mika: じゃあ、ラーメンを たべましょう。 | Then let's eat ramen.
+
+vocab: なくしました | I lost it
+vocab: かばん | bag
+vocab: ありました | I found it
+vocab: おなかが すきました | I'm hungry

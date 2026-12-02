@@ -1,0 +1,30 @@
+format: story
+title: Japan Trip: The Hotel Room
+cast: Mika, Alex
+episode: 78
+scene: apartment
+cover: The Hotel Room
+
+@scene apartment
+> Alex enters left
+& Mika enters left
+> Alex walks to window
+Alex: エアコンは どう つかいますか。 | How do I use the air conditioner?
+> Mika walks to window
+Mika: この ボタンを おして。 | Press this button.
+> Alex looks worried
+Alex: さむい！ | It's cold!
+Mika: じゃあ、おんどを あげて。 | Then turn the temperature up.
+> Alex looks happy
+Alex: あたたかく なりました。 | It got warm.
+> Mika waves
+Mika: おやすみなさい。 | Good night.
+> Alex waves
+Alex: おやすみ。あした、どこへ いく？ | Good night. Where are we going tomorrow?
+> Mika looks excited
+Mika: あしたは…ひみつ！ | Tomorrow... it's a secret!
+
+vocab: エアコン | air conditioner
+vocab: ボタン | button
+vocab: あたたかく なりました | it got warm
+vocab: おやすみなさい | good night
