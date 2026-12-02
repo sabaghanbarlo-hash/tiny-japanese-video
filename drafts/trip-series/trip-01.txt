@@ -1,0 +1,17 @@
+title: Japan Trip: Which Train, Please?
+cast: mika, alex
+episode: 1
+scene: train station
+
+Alex: ミカ、この でんしゃは しぶやに いきますか。 | Mika, does this train go to Shibuya?
+Mika: いいえ、いきません。つぎの でんしゃです。 | No, it doesn't. The next train does.
+Alex: つぎは なんじですか。 | What time is the next one?
+Mika: じゅうじ ごふんです。 | 10:05.
+Alex: ありがとう！ ここで まちます。 | Thanks! I'll wait here.
+Mika: あれ？ アレックスの きっぷは？ | Huh? Where's your ticket?
+Alex: えっ…きっぷが ない！ | What... my ticket is gone!
+
+vocab: でんしゃ | densha | Train
+vocab: いきますか | ikimasu ka | Does it go?
+vocab: つぎ | tsugi | Next
+vocab: きっぷ | kippu | Ticket

@@ -1,0 +1,16 @@
+title: Japan Trip: At the Convenience Store
+cast: mika, alex
+episode: 4
+scene: supermarket
+
+Alex: ミカ、レジで なんと いいますか。 | Mika, what do I say at the register?
+Mika: おべんとうは「あたためて ください」と いいます。 | For a bento, say "please heat it up."
+Alex: あたためて ください。 | Please heat it up.
+Mika: ふくろは いりません、も いえる？ | Can you say "I don't need a bag"?
+Alex: ふくろは いりません。 | I don't need a bag.
+Mika: かんぺき！ | Perfect!
+Alex: ホテルで たべます。 | I'll eat at the hotel.
+
+vocab: あたためて ください | atatamete kudasai | Please heat it up
+vocab: ふくろ | fukuro | Bag
+vocab: いりません | irimasen | I don't need it

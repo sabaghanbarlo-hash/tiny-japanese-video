@@ -1,0 +1,17 @@
+title: Japan Trip: Ordering Ramen
+cast: mika, alex
+episode: 3
+scene: restaurant
+
+Alex: ラーメンを ひとつ ください。 | One ramen, please.
+Mika: わたしも ラーメンを ひとつ おねがいします。 | One ramen for me too, please.
+Alex: みずも ください。 | Water too, please.
+Mika: きたよ！ いただきます！ | It's here! Let's eat!
+Alex: いただきます！ …おいしい！ | Let's eat! ...Delicious!
+Mika: ここは おいしいでしょ？ | This place is good, right?
+Alex: ごちそうさまでした。ホテルに いきましょう。 | Thank you for the meal. Let's go to the hotel.
+
+vocab: ひとつ ください | hitotsu kudasai | One, please
+vocab: いただきます | itadakimasu | Said before eating
+vocab: ごちそうさまでした | gochisousama deshita | Said after eating
+vocab: おいしい | oishii | Delicious
