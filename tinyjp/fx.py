@@ -7,7 +7,16 @@ import math, os
 from PIL import Image, ImageDraw
 from .fonts import font
 
-ON = os.environ.get("TINY_FX") == "1"
+ENV = os.environ.get("TINY_FX") == "1"
+ON = ENV
+
+
+def set_for(stem):
+    """Turn the animation on for ONE video: when TINY_FX=1 is set, or when the script's file name ends with -fx
+    (for example 202612101200-lost-ticket-fx.txt). Every other video renders exactly as before."""
+    global ON
+    ON = ENV or str(stem).endswith("-fx")
+    return ON
 
 
 def _back(u):
