@@ -36,6 +36,10 @@ jobs:
         run: |
           TINY_FX=1 python story.py drafts/fx-preview/trip-02.txt -o /tmp/smoke_fx --dummy-audio --preview /tmp/smoke_fx/frames
           ffprobe -v error -show_entries stream=codec_name,width,height,duration -of default=nw=1 /tmp/smoke_fx/trip-02.mp4
+      - name: Smoke render a directed animated script (the -fx name turns the animation on by itself)
+        run: |
+          python story.py story-examples/03-japan-trip-fx.txt -o /tmp/smoke_trip --dummy-audio
+          ffprobe -v error -show_entries stream=codec_name,width,height,duration -of default=nw=1 /tmp/smoke_trip/03-japan-trip-fx.mp4
       - name: Real voices render (needs internet, uses the free Edge voices)
         run: |
           python story.py story-examples/01-at-the-cafe-plain.txt -o /tmp/real --preview /tmp/real/frames
@@ -48,3 +52,4 @@ jobs:
             /tmp/real
             /tmp/smoke
             /tmp/smoke_fx
+            /tmp/smoke_trip

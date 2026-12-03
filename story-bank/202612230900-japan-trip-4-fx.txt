@@ -1,0 +1,27 @@
+format: story
+title: Japan Trip: At the Konbini
+cast: Mika, Alex
+episode: 73
+scene: supermarket
+cover: At the Konbini
+
+@scene supermarket
+> Alex enters left
+& Mika enters left
+> Alex walks to shelves
+> Alex picks up the onigiri
+> Alex walks to checkout
+& Mika walks to checkout
+Alex: ふくろは いりません。 | I don't need a bag.
+> Mika looks happy
+Mika: いいね！ おはしも ください、と いってね。 | Nice! Also say "chopsticks, please."
+> Alex looks confused
+Alex: おはしを ください。 | Chopsticks, please.
+> Mika cheers
+Mika: かんぺき！ | Perfect!
+> Alex looks happy
+Alex: ホテルで たべます。 | I'll eat at the hotel.
+
+vocab: ふくろ | bag
+vocab: いりません | I don't need it
+vocab: おはし | chopsticks

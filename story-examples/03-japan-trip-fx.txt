@@ -1,0 +1,30 @@
+format: story
+title: Japan Trip: Which Train?
+cast: Mika, Alex
+episode: 59
+scene: train station
+cover: Which Train?
+
+@scene train station
+> Mika enters left
+& Alex enters left
+> Alex walks to departures board
+Alex: この でんしゃは しぶやに いきますか。 | Does this train go to Shibuya?
+> Mika walks to departures board
+Mika: いいえ、いきません。つぎの でんしゃです。 | No, it doesn't. The next one does.
+> Alex looks confused
+Alex: つぎは なんじですか。 | What time is the next one?
+Mika: じゅうじ ごふんです。 | At 10:05.
+> Alex looks happy
+Alex: ありがとう！ ここで まちます。 | Thanks! I'll wait here.
+> Alex walks to platform
+& Mika walks to platform
+> Mika looks surprised
+Mika: あれ？ アレックスの きっぷは？ | Huh? Where's your ticket?
+> Alex looks worried
+Alex: えっ…きっぷが ない！ | What...? My ticket is gone!
+
+vocab: でんしゃ | train
+vocab: いきますか | does it go?
+vocab: つぎ | next
+vocab: きっぷ | ticket

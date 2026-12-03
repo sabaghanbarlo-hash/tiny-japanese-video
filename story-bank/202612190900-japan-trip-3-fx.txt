@@ -1,0 +1,35 @@
+format: story
+title: Japan Trip: Ordering Ramen
+cast: Mika, Alex
+episode: 69
+scene: restaurant
+cover: Ordering Ramen
+
+@scene restaurant
+> Mika enters left
+& Alex enters left
+> Mika walks to table
+& Alex walks to table
+> Alex picks up the menu
+Alex: ラーメンを ひとつ ください。 | One ramen, please.
+> Alex puts away the menu
+Mika: わたしも ラーメンを ひとつ おねがいします。 | One ramen for me too, please.
+Alex: みずも ください。 | Water too, please.
+> Mika walks to counter
+& Alex walks to counter
+> Mika buys a ramen
+& Alex buys a ramen
+> Mika looks excited
+Mika: きたよ！ いただきます！ | It's here! Let's eat!
+> Mika eats the ramen
+& Alex eats the ramen
+Alex: おいしい！ | Delicious!
+> Mika looks happy
+Mika: ここは おいしいでしょ？ | This place is good, right?
+> Alex finishes the ramen
+Alex: ごちそうさまでした。ホテルに いきましょう。 | Thank you for the meal. Let's go to the hotel.
+
+vocab: ひとつ ください | one, please
+vocab: いただきます | said before eating
+vocab: ごちそうさまでした | said after eating
+vocab: おいしい | delicious
