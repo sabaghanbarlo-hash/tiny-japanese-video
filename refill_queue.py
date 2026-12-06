@@ -54,7 +54,12 @@ def to_render():
 
 def check(path):
     """Validate with the renderer the workflow will use: parse the script and draw one frame (no voice, no ffmpeg)."""
-    if re.search(r"^format:\s*story", open(path, encoding="utf-8").read(), re.I | re.M):
+    if re.search(r"^format:\s*scene", open(path, encoding="utf-8").read(), re.I | re.M):
+        if not os.path.exists("scene-reels/scene_reel.py"):      # scene-style Reel (tiny-scene-reels), checked out by the workflow
+            log("::warning::scene-reels/ is not checked out, so scene scripts are not checked here")
+            return True
+        cmd = [sys.executable, "scene-reels/scene_reel.py", "jp", path, "--check"]
+    elif re.search(r"^format:\s*story", open(path, encoding="utf-8").read(), re.I | re.M):
         cmd = [sys.executable, "story.py", path, "--check"]
     elif os.path.exists("tinyvideo.py"):
         cmd = [sys.executable, "tinyvideo.py", path, "--preview",

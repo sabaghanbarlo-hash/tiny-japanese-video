@@ -30,11 +30,18 @@ jobs:
       render: ${{ steps.plan.outputs.render }}
     steps:
       - uses: actions/checkout@v4
+      - name: Get the scene renderer (tiny-scene-reels)
+        uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-scene-reels
+          path: scene-reels
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: |
+          pip install -r requirements.txt
+          pip install -r scene-reels/jp/requirements.txt
       - name: Plan and write scripts
         id: plan
         env:
@@ -63,7 +70,11 @@ jobs:
           mkdir -p output
           for f in $RENDER; do
             b=$(basename "${f%.txt}")
-            if grep -qiE '^format:[[:space:]]*story' "$f"; then
+            if grep -qiE '^format:[[:space:]]*scene' "$f"; then
+              # scene-style Reel (tall, full-screen look). A failed render is skipped and retried on the next run so it never blocks the other Reels.
+              python scene-reels/scene_reel.py jp "$f" -o output || { echo "::warning::scene render failed for $f - skipped, will retry next run"; continue; }
+              rm -f "output/$b.cover.png"
+            elif grep -qiE '^format:[[:space:]]*story' "$f"; then
               python story.py "$f" -o output
             else
               python tinyvideo.py "$f" -o "output/$b.mp4"
