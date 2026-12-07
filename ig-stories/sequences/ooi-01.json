@@ -1,0 +1,84 @@
+{
+  "id": "ooi-01",
+  "title": "多い - many",
+  "level": "N4",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“There are many”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "多い",
+      "reading": "おおい",
+      "en": "many",
+      "example": {
+        "jp": "人が多いです。",
+        "reading": "ひとがおおいです。",
+        "en": "There are many people."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "station",
+      "title": "多い · Many",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "今日は人が多いですね。",
+          "en": "There are so many people today."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "ええ、お祭りですから。",
+          "en": "Yes, because of the festival."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "楽しみですね！",
+          "en": "I'm looking forward to it!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "多い",
+      "question": "What does this word mean?",
+      "options": [
+        "Few",
+        "Many",
+        "Big",
+        "Heavy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "多い",
+      "reading": "おおい",
+      "en": "Many",
+      "note": [
+        "多いです = There are many (polite).",
+        "Opposite: 少ない (すくない) = few."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 少ない (few)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-10T18:00:00+00:00"
+}

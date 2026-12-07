@@ -1,0 +1,84 @@
+{
+  "id": "atsui-hot-01",
+  "title": "熱い - hot (to the touch)",
+  "level": "N4",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's hot”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "熱い",
+      "reading": "あつい",
+      "en": "hot (to the touch)",
+      "example": {
+        "jp": "このスープは熱いです。",
+        "reading": "このスープはあついです。",
+        "en": "This soup is hot."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "restaurant",
+      "title": "熱い · Hot (to the touch)",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "このスープは熱いですよ。",
+          "en": "This soup is hot."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "気をつけます。",
+          "en": "I'll be careful."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "ゆっくり飲んでください。",
+          "en": "Please drink slowly."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "熱い",
+      "question": "What does this word mean?",
+      "options": [
+        "Cold (to the touch)",
+        "Hot (to the touch)",
+        "Spicy",
+        "Bright"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "熱い",
+      "reading": "あつい",
+      "en": "Hot (to the touch)",
+      "note": [
+        "熱いです = It's hot to the touch (polite).",
+        "暑い is for weather. Same sound, different kanji."
+      ],
+      "cta": "Watch our latest Reel for more everyday Japanese",
+      "teaser": "Tomorrow: 悲しい (sad)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-17T18:00:00+00:00"
+}

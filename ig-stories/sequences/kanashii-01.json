@@ -1,0 +1,84 @@
+{
+  "id": "kanashii-01",
+  "title": "悲しい - sad",
+  "level": "N4",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm sad”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "悲しい",
+      "reading": "かなしい",
+      "en": "sad",
+      "example": {
+        "jp": "悲しい映画を見ました。",
+        "reading": "かなしいえいがをみました。",
+        "en": "I watched a sad movie."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "home",
+      "title": "悲しい · Sad",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "この映画は悲しいですね。",
+          "en": "This movie is sad."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "泣きました。",
+          "en": "I cried."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "私もです。",
+          "en": "Me too."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "悲しい",
+      "question": "What does this word mean?",
+      "options": [
+        "Happy",
+        "Sad",
+        "Angry",
+        "Sleepy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "悲しい",
+      "reading": "かなしい",
+      "en": "Sad",
+      "note": [
+        "悲しいです = I'm sad (polite).",
+        "Opposite: 嬉しい (うれしい) = happy, glad."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 厳しい (strict)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-18T18:00:00+00:00"
+}

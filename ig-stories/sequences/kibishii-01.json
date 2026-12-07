@@ -1,0 +1,84 @@
+{
+  "id": "kibishii-01",
+  "title": "厳しい - strict",
+  "level": "N3",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“They're strict”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "厳しい",
+      "reading": "きびしい",
+      "en": "strict",
+      "example": {
+        "jp": "先生は厳しいです。",
+        "reading": "せんせいはきびしいです。",
+        "en": "The teacher is strict."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "classroom",
+      "title": "厳しい · Strict",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "新しい先生はどうですか？",
+          "en": "How is the new teacher?"
+        },
+        {
+          "speaker": "Alex",
+          "jp": "ちょっと厳しいです。",
+          "en": "A bit strict."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "でも、教え方は上手です。",
+          "en": "But they teach well."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "厳しい",
+      "question": "What does this word mean?",
+      "options": [
+        "Kind",
+        "Funny",
+        "Strict",
+        "Young"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "jp": "厳しい",
+      "reading": "きびしい",
+      "en": "Strict",
+      "note": [
+        "厳しいです = It's strict (polite).",
+        "Also for harsh conditions: 厳しい冬 = a harsh winter."
+      ],
+      "cta": "Watch our latest Reel for more everyday Japanese",
+      "teaser": "Tomorrow: 危ない (dangerous)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-19T18:00:00+00:00"
+}

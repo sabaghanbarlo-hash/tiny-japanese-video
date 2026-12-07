@@ -1,0 +1,84 @@
+{
+  "id": "sukunai-01",
+  "title": "少ない - few",
+  "level": "N4",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“There are few”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "少ない",
+      "reading": "すくない",
+      "en": "few",
+      "example": {
+        "jp": "今日はお客さんが少ないです。",
+        "reading": "きょうはおきゃくさんがすくないです。",
+        "en": "There are few customers today."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "cafe",
+      "title": "少ない · Few",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "今日は人が少ないですね。",
+          "en": "There are few people today."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "ええ、雨ですから。",
+          "en": "Yes, because it's raining."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "ゆっくりできますね。",
+          "en": "We can relax."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "少ない",
+      "question": "What does this word mean?",
+      "options": [
+        "Many",
+        "Easy",
+        "Few",
+        "Late"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "jp": "少ない",
+      "reading": "すくない",
+      "en": "Few",
+      "note": [
+        "少ないです = There are few (polite).",
+        "Opposite: 多い (おおい) = many."
+      ],
+      "cta": "Watch our latest Reel for more everyday Japanese",
+      "teaser": "Tomorrow: 弱い (weak)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-11T18:00:00+00:00"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "urayamashii-01",
+  "title": "羨ましい - envious",
+  "level": "N2",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm envious”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "羨ましい",
+      "reading": "うらやましい",
+      "en": "envious",
+      "example": {
+        "jp": "旅行に行けて、羨ましいです。",
+        "reading": "りょこうにいけて、うらやましいです。",
+        "en": "I'm envious that you can go on a trip."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "cafe",
+      "title": "羨ましい · Envious",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "来週、沖縄に行きます。",
+          "en": "I'm going to Okinawa next week."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "いいですね。羨ましいです。",
+          "en": "Nice. I'm envious."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "お土産を買いますね。",
+          "en": "I'll buy you a souvenir."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "羨ましい",
+      "question": "What does this word mean?",
+      "options": [
+        "Busy",
+        "Envious",
+        "Scary",
+        "Lonely"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "羨ましい",
+      "reading": "うらやましい",
+      "en": "Envious",
+      "note": [
+        "羨ましいです = I'm envious (polite).",
+        "羨ましい！ is also a friendly 'Lucky you!'"
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: ひどい (terrible)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-22T18:00:00+00:00"
+}

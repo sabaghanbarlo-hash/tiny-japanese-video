@@ -1,0 +1,84 @@
+{
+  "id": "abunai-01",
+  "title": "危ない - dangerous",
+  "level": "N4",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's dangerous”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "危ない",
+      "reading": "あぶない",
+      "en": "dangerous",
+      "example": {
+        "jp": "ここは危ないです。",
+        "reading": "ここはあぶないです。",
+        "en": "It's dangerous here."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "street",
+      "title": "危ない · Dangerous",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "危ない！車が来ます！",
+          "en": "Watch out! A car is coming!"
+        },
+        {
+          "speaker": "Mika",
+          "jp": "ありがとう、気をつけます。",
+          "en": "Thanks, I'll be careful."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "ここは危ないですよ。",
+          "en": "It's dangerous here."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "危ない",
+      "question": "What does this word mean?",
+      "options": [
+        "Narrow",
+        "Dangerous",
+        "Safe",
+        "Rare"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "危ない",
+      "reading": "あぶない",
+      "en": "Dangerous",
+      "note": [
+        "危ない！ = Watch out! (shouted in a hurry)",
+        "危ないです = It's dangerous (polite)."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 懐かしい (nostalgic)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-20T18:00:00+00:00"
+}
