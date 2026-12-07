@@ -1,5 +1,14 @@
 [
   {
+    "id": "abunai-01",
+    "title": "危ない - dangerous",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-20T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "akai-01",
     "title": "赤い - red",
     "level": "N5",
@@ -63,6 +72,15 @@
     "status": "ready"
   },
   {
+    "id": "atsui-hot-01",
+    "title": "熱い - hot (to the touch)",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-17T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "chiisai-01",
     "title": "小さい - small",
     "level": "N5",
@@ -99,6 +117,15 @@
     "status": "ready"
   },
   {
+    "id": "futoi-01",
+    "title": "太い - thick",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-13T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "hayai-01",
     "title": "速い - fast",
     "level": "N5",
@@ -117,6 +144,15 @@
     "status": "ready"
   },
   {
+    "id": "hidoi-01",
+    "title": "ひどい - terrible",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-23T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "hiroi-01",
     "title": "広い - spacious",
     "level": "N5",
@@ -132,6 +168,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-24T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "hosoi-01",
+    "title": "細い - slim",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-14T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -159,6 +204,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-23T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "kanashii-01",
+    "title": "悲しい - sad",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-18T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -195,6 +249,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-05T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "kibishii-01",
+    "title": "厳しい - strict",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-19T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -270,6 +333,15 @@
     "status": "ready"
   },
   {
+    "id": "natsukashii-01",
+    "title": "懐かしい - nostalgic",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-21T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "nemui-01",
     "title": "眠い - sleepy",
     "level": "N4",
@@ -312,6 +384,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-06T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "ooi-01",
+    "title": "多い - many",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-10T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -369,6 +450,15 @@
     "status": "ready"
   },
   {
+    "id": "sukunai-01",
+    "title": "少ない - few",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-11T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "suzushii-01",
     "title": "涼しい - cool",
     "level": "N4",
@@ -414,12 +504,30 @@
     "status": "ready"
   },
   {
+    "id": "tsumetai-01",
+    "title": "冷たい - cold (to the touch)",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-16T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "tsuyoi-01",
     "title": "強い - strong",
     "level": "N5",
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-04T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "urayamashii-01",
+    "title": "羨ましい - envious",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-22T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -447,6 +555,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-12-07T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "utsukushii-01",
+    "title": "美しい - beautiful",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-15T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -492,6 +609,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-12-09T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "yowai-01",
+    "title": "弱い - weak",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-12T18:00:00+00:00",
     "status": "ready"
   }
 ]
