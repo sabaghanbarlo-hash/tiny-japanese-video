@@ -113,3 +113,4 @@ mx-27-i-want-beer
 px-23-im-full
 202612030758-coin-locker
 mx-28-yes-is-not-understand
+px-24-im-thirsty
