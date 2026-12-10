@@ -53,3 +53,4 @@ px-23-im-full
 mx-28-yes-is-not-understand
 px-24-im-thirsty
 px-25-im-tired
+mx-29-not-tasty
