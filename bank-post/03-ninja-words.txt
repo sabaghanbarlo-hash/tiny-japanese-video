@@ -1,0 +1,12 @@
+title: Japanese words from ninja anime
+format: post
+theme: ninja
+kicker: Japanese words from
+heading: Ninja Anime
+
+word: 忍者 | にんじゃ | ninja | ninja | 🥷
+word: 手裏剣 | しゅりけん | shuriken | throwing star | ⭐
+word: 修行 | しゅぎょう | shugyou | training | 💪
+word: 秘密 | ひみつ | himitsu | secret | 🤫
+word: 影 | かげ | kage | shadow | 🌑
+word: 速い | はやい | hayai | fast | ⚡

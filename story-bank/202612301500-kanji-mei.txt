@@ -1,0 +1,8 @@
+title: The sun + the moon = which kanji?
+format: card
+type: compound
+
+part: 日 | ひ | hi | sun
+part: 月 | つき | tsuki | moon
+result: 明るい | あかるい | akarui | bright
+tip: Sun and moon together light up everything.

@@ -1,0 +1,8 @@
+title: Two trees = which kanji?
+format: card
+type: compound
+
+part: 木 | き | ki | tree
+part: 木 | き | ki | tree
+result: 林 | はやし | hayashi | woods
+tip: Two trees side by side make a small woods.

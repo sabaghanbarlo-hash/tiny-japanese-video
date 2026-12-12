@@ -1,0 +1,12 @@
+title: Japanese words from cooking anime
+format: post
+theme: cooking
+kicker: Japanese words from
+heading: Cooking Anime
+
+word: 料理 | りょうり | ryouri | cooking | 🍳
+word: 美味しい | おいしい | oishii | delicious | 😋
+word: 米 | こめ | kome | rice | 🍚
+word: 味噌 | みそ | miso | miso | 🥣
+word: 包丁 | ほうちょう | houchou | kitchen knife | 🔪
+word: 辛い | からい | karai | spicy | 🌶️

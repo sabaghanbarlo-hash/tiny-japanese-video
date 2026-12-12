@@ -35,3 +35,20 @@ To reorder, rename the files (the 12-digit prefix decides the order). To add a r
 | 28 | Last Train? | Out late in Japan? Ask this before you miss the last train 🚃 |
 | 29 | Table for Two | Walking into a restaurant in Japan with no reservation? Say this 🍻 |
 | 30 | Looking for Souvenirs | Looking for souvenirs in Japan? Say this to the staff 🎁 |
+
+## Card reels (new format, `format: card`)
+
+Six card Reels sit in this folder between the travel phrases. They are rendered by `tiny-scene-reels/cards` and post like every other Reel, one per day in file-name order (the `1500` in the name just slots them in between the `0900` and `1200` items).
+
+| Name | Type | Caption hook |
+|---|---|---|
+| 202612151500-kanji-iwa | kanji compound | Mountain + stone = ? 🏔️🪨 |
+| 202612181500-whatsthis-drinks | what's this | Ordering a drink in Japan? Know these 6 words first 🥤 |
+| 202612211500-quiz-verbs | quiz | 4 everyday verbs. Can you get 4/4? 🎯 |
+| 202612241500-twist-yoji | reading twist | 4 o'clock is NOT what you think ⏰ |
+| 202612271500-kanji-hayashi | kanji compound | Tree + tree = ? 🌳🌳 |
+| 202612301500-kanji-mei | kanji compound | Sun + moon = ? ☀️🌙 |
+
+## Carousel posts (`bank-post/`)
+
+Anime-themed image carousels, posted by `daily-post.yml` (Mon, Wed, Fri 15:00 UTC) from `bank-post/` in file-name order. Posted names are listed in `posted-post.txt`.
