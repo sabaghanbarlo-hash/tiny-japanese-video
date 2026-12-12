@@ -1,0 +1,85 @@
+name: Daily carousel post
+
+# Posts one anime-themed image carousel (cover + word slides) to Instagram from bank-post/ (file-name order).
+# Three times a week by default; change the cron line to post more or less often.
+# No AI, no API keys except the COMPOSIO_API_KEY secret already used by daily-reel.yml.
+
+on:
+  schedule:
+    - cron: "0 15 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Post to Instagram? (false = only render the slides and commit them)"
+        default: "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carousel-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the card renderer (tiny-scene-reels)
+        uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-scene-reels
+          path: scene-reels
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: |
+          pip install -r requirements.txt
+          pip install -r scene-reels/jp/requirements.txt
+      - name: Pick the next carousel
+        id: pick
+        run: python pick_post.py
+      - name: System dependencies
+        if: ${{ steps.pick.outputs.name != '' }}
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/mono-official-stable.list
+          sudo timeout 120 apt-get update -y -o Acquire::Retries=3 -o Acquire::http::Timeout=20 || true
+          sudo timeout 240 apt-get install -y --no-install-recommends fonts-noto-cjk fonts-noto-color-emoji
+      - name: Render the slides
+        if: ${{ steps.pick.outputs.name != '' }}
+        env:
+          NAME: ${{ steps.pick.outputs.name }}
+        run: python scene-reels/cards/card_post.py jp "bank-post/$NAME.txt" -o post-out
+      - name: Commit the slides (Instagram fetches them from this public repo)
+        if: ${{ steps.pick.outputs.name != '' }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add post-out
+          git commit -m "Carousel slides [skip ci]" || echo "nothing to commit"
+          git pull --rebase
+          git push
+      - name: Publish to Instagram
+        if: ${{ steps.pick.outputs.name != '' && github.event.inputs.post != 'false' }}
+        env:
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          NAME: ${{ steps.pick.outputs.name }}
+        run: |
+          if [ -z "$COMPOSIO_API_KEY" ]; then echo "::error::Add the COMPOSIO_API_KEY repository secret."; exit 1; fi
+          python -u publish_post.py "$NAME"
+      - name: Mark as posted
+        if: ${{ steps.pick.outputs.name != '' && github.event.inputs.post != 'false' }}
+        env:
+          NAME: ${{ steps.pick.outputs.name }}
+        run: |
+          echo "$NAME" >> posted-post.txt
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add posted-post.txt
+          git commit -m "Mark carousel as posted [skip ci]"
+          git pull --rebase
+          git push

@@ -59,6 +59,11 @@ def check(path):
             log("::warning::scene-reels/ is not checked out, so scene scripts are not checked here")
             return True
         cmd = [sys.executable, "scene-reels/scene_reel.py", "jp", path, "--check"]
+    elif re.search(r"^format:\s*card", open(path, encoding="utf-8").read(), re.I | re.M):
+        if not os.path.exists("scene-reels/cards/card_reel.py"):    # card Reels (tiny-scene-reels/cards), checked out by the workflow
+            log("::warning::scene-reels/cards is not available, so card scripts are not checked here")
+            return True
+        cmd = [sys.executable, "scene-reels/cards/card_reel.py", "jp", path, "--check"]
     elif re.search(r"^format:\s*story", open(path, encoding="utf-8").read(), re.I | re.M):
         cmd = [sys.executable, "story.py", path, "--check"]
     elif os.path.exists("tinyvideo.py"):

@@ -1,0 +1,12 @@
+title: Japanese words from school anime
+format: post
+theme: school
+kicker: Japanese words from
+heading: School Anime
+
+word: 先生 | せんせい | sensei | teacher | 🧑‍🏫
+word: 宿題 | しゅくだい | shukudai | homework | 📝
+word: 教室 | きょうしつ | kyoushitsu | classroom | 🏫
+word: 友達 | ともだち | tomodachi | friend | 🤝
+word: 試験 | しけん | shiken | exam | 📋
+word: 制服 | せいふく | seifuku | uniform | 👔
