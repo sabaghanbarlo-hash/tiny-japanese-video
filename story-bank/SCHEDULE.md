@@ -52,3 +52,18 @@ Six card Reels sit in this folder between the travel phrases. They are rendered 
 ## Carousel posts (`bank-post/`)
 
 Anime-themed image carousels, posted by `daily-post.yml` (Mon, Wed, Fri 15:00 UTC) from `bank-post/` in file-name order. Posted names are listed in `posted-post.txt`.
+
+## More cards and carousels (added Dec 13)
+
+The regular daily Reels in this folder end on Jan 2, so these four cards continue the plan after that (one per day in file-name order). They are rendered by `tiny-scene-reels/cards`.
+
+| Name | Type | Caption hook |
+|---|---|---|
+| 202701031500-kanji-yasumu | kanji compound | Person + tree = ? 🧍🌳 |
+| 202701061500-quiz-colors | quiz | 4 colors in Japanese. Can you get 4/4? 🎨 |
+| 202701091500-whatsthis-weather | what's this | 6 weather words you will hear in Japan ☀️🌧️ |
+| 202701121500-twist-sanbon | counting twist | 3 long things in Japanese: not what you think 🖊️ |
+
+Four more carousels in `bank-post/` (Mon, Wed, Fri 15:00 UTC): 07 Haikyu!! (sports), 08 Detective Conan, 09 magical girl anime, 10 Gundam. That is 10 carousels, about 3 weeks.
+
+The same card scripts also run on YouTube as Shorts (see `tiny-japanese-youtube`, `cards/` folder and `PLAN.md`). The Japanese was written with AI help: have a Japanese speaker check new kanji and reading lines before they post.
