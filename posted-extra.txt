@@ -59,3 +59,4 @@ mx-30-this-person
 px-27-what-time
 mx-31-one-cake
 px-28-your-age
+mx-32-300-yen
