@@ -131,3 +131,4 @@ px-29-where-from
 202612092128-ski-rental
 px-30-first-time-japan
 202612102316-convenience-store-scene
+mx-34-800-yen
