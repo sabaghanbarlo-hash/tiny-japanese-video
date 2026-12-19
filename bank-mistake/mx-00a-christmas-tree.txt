@@ -1,0 +1,17 @@
+title: Christmas Tree in Japanese?
+cast: mika, alex
+episode: 90
+scene: park
+
+Alex: クリスマスツリーは にほんごで なに？ | What's "Christmas tree" in Japanese?
+Mika: クリスマスツリー だよ。 | It's "kurisumasu tsurii."
+Alex: えっ！ えいごと おなじ！ | What! That's the same as English!
+Mika: そう。 ほんものの きは「き」。 クリスマスは「ツリー」だよ。 | Yep. A real tree is "ki." At Christmas, it's "tsurii."
+Alex: 「き」じゃ ない の？！ | It's not "ki"?!
+Mika: うん！ ツリーは えいごから きた ことば だよ。 | Right! "Tsurii" is a word that came from English.
+Alex: ふしぎ！ クリスマスツリーは クリスマスツリー！ | So strange! A Christmas tree is a "Christmas tree"!
+Mika: そう！ きれい でしょう？ | Yep! Pretty, right?
+
+vocab: クリスマスツリー | kurisumasu tsurii | Christmas tree
+vocab: き | ki | tree
+vocab: きれい | kirei | pretty
