@@ -1,0 +1,17 @@
+title: Viking Restaurant in Japan?
+cast: mika, alex
+episode: 94
+scene: restaurant
+
+Mika: ひるごはんは バイキングに いこう！ | Let's go to a "viking" for lunch!
+Alex: バイキング？！ ヘルメットが いる の？ | A viking?! Do I need a helmet?
+Mika: ふふ、いらない よ！ バイキングは ビュッフェの こと！ | Haha, no! "Baikingu" means a buffet!
+Alex: ビュッフェ？ たべほうだい？ | A buffet? All you can eat?
+Mika: そう！ すきな ものを たくさん たべて！ | Yes! Eat lots of what you like!
+Alex: やった！ バイキング、いこう！ | Yay! Let's go to the buffet!
+Mika: ヘルメットは おいて いこう！ | Leave the helmet at home!
+Alex: はーい！ バイキング、たのしみ！ | Okay! I can't wait for the buffet!
+
+vocab: バイキング | baikingu | buffet (all-you-can-eat)
+vocab: たべほうだい | tabehoudai | all you can eat
+vocab: ヘルメット | herumetto | helmet
