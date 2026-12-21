@@ -1,0 +1,84 @@
+{
+  "id": "kakkoii-01",
+  "title": "かっこいい - cool (stylish)",
+  "level": "N3",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's cool”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "かっこいい",
+      "reading": "かっこいい",
+      "en": "cool (stylish)",
+      "example": {
+        "jp": "あの車はかっこいいです。",
+        "reading": "あのくるまはかっこいいです。",
+        "en": "That car is cool."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "store",
+      "title": "かっこいい · Cool (stylish)",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "このジャケット、かっこいいですね。",
+          "en": "This jacket is cool."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "着てみてください。",
+          "en": "Try it on."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "似合いますか？",
+          "en": "Does it suit me?"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "かっこいい",
+      "question": "What does this word mean?",
+      "options": [
+        "Cold",
+        "Cheap",
+        "Cool (stylish)",
+        "Noisy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "jp": "かっこいい",
+      "reading": "かっこいい",
+      "en": "Cool (stylish)",
+      "note": [
+        "かっこいいです = It's cool (polite).",
+        "Used for people and things."
+      ],
+      "cta": "Watch our latest Reel for more everyday Japanese",
+      "teaser": "Tomorrow: 眩しい (dazzling)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-31T18:00:00+00:00"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "erai-01",
+  "title": "偉い - admirable",
+  "level": "N2",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“That's admirable”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "偉い",
+      "reading": "えらい",
+      "en": "admirable",
+      "example": {
+        "jp": "毎日勉強して、偉いですね。",
+        "reading": "まいにちべんきょうして、えらいですね。",
+        "en": "You study every day. How admirable."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "classroom",
+      "title": "偉い · Admirable",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "毎日日本語を勉強しています。",
+          "en": "I study Japanese every day."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "偉いですね！",
+          "en": "That's admirable!"
+        },
+        {
+          "speaker": "Mika",
+          "jp": "ありがとう。",
+          "en": "Thank you."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "偉い",
+      "question": "What does this word mean?",
+      "options": [
+        "Lazy",
+        "Admirable",
+        "Noisy",
+        "Poor"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "偉い",
+      "reading": "えらい",
+      "en": "Admirable",
+      "note": [
+        "偉いですね = Well done! / That's admirable.",
+        "Often said as praise to friends or children."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 騒がしい (noisy)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2027-01-03T18:00:00+00:00"
+}

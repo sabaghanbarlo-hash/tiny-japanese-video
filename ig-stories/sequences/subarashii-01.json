@@ -1,0 +1,84 @@
+{
+  "id": "subarashii-01",
+  "title": "素晴らしい - wonderful",
+  "level": "N3",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's wonderful”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "素晴らしい",
+      "reading": "すばらしい",
+      "en": "wonderful",
+      "example": {
+        "jp": "素晴らしい天気ですね。",
+        "reading": "すばらしいてんきですね。",
+        "en": "What wonderful weather."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "classroom",
+      "title": "素晴らしい · Wonderful",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "このクラスの発表は素晴らしいですね。",
+          "en": "This class's presentations are wonderful."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "ありがとうございます。",
+          "en": "Thank you."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "皆さん頑張りましたね。",
+          "en": "Everyone worked hard."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "素晴らしい",
+      "question": "What does this word mean?",
+      "options": [
+        "Terrible",
+        "Heavy",
+        "Wonderful",
+        "Short"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "jp": "素晴らしい",
+      "reading": "すばらしい",
+      "en": "Wonderful",
+      "note": [
+        "素晴らしいです = It's wonderful (polite).",
+        "Stronger praise than いい or よかった."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: かっこいい (cool)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-30T18:00:00+00:00"
+}

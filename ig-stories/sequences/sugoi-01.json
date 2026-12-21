@@ -1,0 +1,84 @@
+{
+  "id": "sugoi-01",
+  "title": "凄い - amazing",
+  "level": "N4",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's amazing”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "凄い",
+      "reading": "すごい",
+      "en": "amazing",
+      "example": {
+        "jp": "この絵は凄いです。",
+        "reading": "このえはすごいです。",
+        "en": "This painting is amazing."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "park",
+      "title": "凄い · Amazing",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "見て！あのダンス、凄い！",
+          "en": "Look! That dance is amazing!"
+        },
+        {
+          "speaker": "Alex",
+          "jp": "本当に凄いですね。",
+          "en": "It really is amazing."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "動画を撮りましょう。",
+          "en": "Let's film it."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "凄い",
+      "question": "What does this word mean?",
+      "options": [
+        "Boring",
+        "Amazing",
+        "Cheap",
+        "Quiet"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "凄い",
+      "reading": "すごい",
+      "en": "Amazing",
+      "note": [
+        "凄いです = It's amazing (polite).",
+        "Often written in hiragana: すごい."
+      ],
+      "cta": "Watch our latest Reel for more everyday Japanese",
+      "teaser": "Tomorrow: 素晴らしい (wonderful)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-29T18:00:00+00:00"
+}

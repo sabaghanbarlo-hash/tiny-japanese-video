@@ -1,0 +1,84 @@
+{
+  "id": "hayai-early-01",
+  "title": "早い - early",
+  "level": "N5",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's early”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "早い",
+      "reading": "はやい",
+      "en": "early",
+      "example": {
+        "jp": "明日は朝が早いです。",
+        "reading": "あしたはあさがはやいです。",
+        "en": "Tomorrow morning is early."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "station",
+      "title": "早い · Early",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "明日は朝が早いです。",
+          "en": "Tomorrow morning is early."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "何時に起きますか？",
+          "en": "What time will you get up?"
+        },
+        {
+          "speaker": "Alex",
+          "jp": "五時です。",
+          "en": "Five o'clock."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "早い",
+      "question": "What does this word mean?",
+      "options": [
+        "Fast",
+        "Late",
+        "Early",
+        "Slow"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "jp": "早い",
+      "reading": "はやい",
+      "en": "Early",
+      "note": [
+        "早いです = It's early (polite).",
+        "速い (fast) sounds the same: 速い = high speed."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 凄い (amazing)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-28T18:00:00+00:00"
+}

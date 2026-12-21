@@ -1,0 +1,84 @@
+{
+  "id": "kuwashii-01",
+  "title": "詳しい - knowledgeable",
+  "level": "N2",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“They know a lot”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "詳しい",
+      "reading": "くわしい",
+      "en": "knowledgeable",
+      "example": {
+        "jp": "彼は日本の歴史に詳しいです。",
+        "reading": "かれはにほんのれきしにくわしいです。",
+        "en": "He knows a lot about Japanese history."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "cafe",
+      "title": "詳しい · Knowledgeable",
+      "lines": [
+        {
+          "speaker": "Mika",
+          "jp": "ラーメンに詳しいですか？",
+          "en": "Do you know a lot about ramen?"
+        },
+        {
+          "speaker": "Alex",
+          "jp": "はい、詳しいです。",
+          "en": "Yes, I do."
+        },
+        {
+          "speaker": "Mika",
+          "jp": "おすすめを教えてください。",
+          "en": "Please tell me your recommendation."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "詳しい",
+      "question": "What does this word mean?",
+      "options": [
+        "Lazy",
+        "Tidy",
+        "Knowledgeable",
+        "Kind"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "jp": "詳しい",
+      "reading": "くわしい",
+      "en": "Knowledgeable",
+      "note": [
+        "詳しいです = I know a lot about it (polite).",
+        "Pattern: Aに詳しい = knows a lot about A."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 激しい (intense)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2027-01-05T18:00:00+00:00"
+}

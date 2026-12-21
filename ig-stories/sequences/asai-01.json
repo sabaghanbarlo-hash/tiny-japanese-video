@@ -1,0 +1,84 @@
+{
+  "id": "asai-01",
+  "title": "浅い - shallow",
+  "level": "N3",
+  "scene": "sakura",
+  "approved": true,
+  "uncertain": [
+    "Level label comes from unofficial community word lists (JLPT publishes no official vocabulary list).",
+    "Dialogue and example sentence were written by AI and have NOT been checked by a native speaker."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's shallow”",
+        "in Japanese?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "skip": true,
+      "jp": "浅い",
+      "reading": "あさい",
+      "en": "shallow",
+      "example": {
+        "jp": "この川は浅いです。",
+        "reading": "このかわはあさいです。",
+        "en": "This river is shallow."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "park",
+      "title": "浅い · Shallow",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "jp": "この池は浅いですか？",
+          "en": "Is this pond shallow?"
+        },
+        {
+          "speaker": "Mika",
+          "jp": "はい、子どもも遊べます。",
+          "en": "Yes, kids can play too."
+        },
+        {
+          "speaker": "Alex",
+          "jp": "安全ですね。",
+          "en": "That's safe."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "jp": "浅い",
+      "question": "What does this word mean?",
+      "options": [
+        "Deep",
+        "Shallow",
+        "Narrow",
+        "Dirty"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "jp": "浅い",
+      "reading": "あさい",
+      "en": "Shallow",
+      "note": [
+        "浅いです = It's shallow (polite).",
+        "Opposite: 深い (ふかい) = deep."
+      ],
+      "cta": "Tell us your answer in the comments!",
+      "teaser": "Tomorrow: 厚い (thick)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (Japanese written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-24T18:00:00+00:00"
+}
