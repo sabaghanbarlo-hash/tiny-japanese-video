@@ -1,0 +1,11 @@
+title: Alex gave his teacher a present like this. Oops!
+episode: 60
+format: mistake
+scene: classroom
+weather: none
+
+Alex: せんせい、これ、あげる。 | Teacher, here, have this. (too casual!)
+Mika: アレックス！せんせいだよ！ | Alex! That's your teacher!
+Mika: 「これ、どうぞ」だよ。 | Say "Please, this is for you."
+
+vocab: これ、どうぞ | kore, douzo | Please, this is for you
