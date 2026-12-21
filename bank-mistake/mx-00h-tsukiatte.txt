@@ -1,0 +1,11 @@
+title: Alex asked Mika to go with him like this. Oops!
+episode: 56
+format: mistake
+scene: street
+weather: none
+
+Alex: ミカ、つきあって ください！ | Mika, go out with me! (he only meant "come along")
+Mika: えっ！？わたしと！？ | What?! With me?!
+Mika: 「いっしょに きて ください」だよ。 | Say "Please come with me."
+
+vocab: いっしょに きて ください | issho ni kite kudasai | Please come with me
