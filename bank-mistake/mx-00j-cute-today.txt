@@ -1,0 +1,11 @@
+title: Alex complimented Mika like this. Big mistake!
+episode: 58
+format: mistake
+scene: cafe
+weather: none
+
+Alex: ミカ、きょうは かわいいね！ | Mika, you're cute today!
+Mika: きょう「は」！？ | TODAY?!
+Mika: 「きょうも かわいいね」だよ。 | Say "You're cute today too."
+
+vocab: きょうも | kyou mo | Today too
