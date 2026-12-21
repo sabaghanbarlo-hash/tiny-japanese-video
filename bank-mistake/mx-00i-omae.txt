@@ -1,0 +1,11 @@
+title: Alex copied anime and said this to Mika. Rude!
+episode: 57
+format: mistake
+scene: classroom
+weather: none
+
+Alex: おまえ、げんき？ | Hey you, how are you? (very rough!)
+Mika: おまえ！？ | "Omae"?!
+Mika: 「ミカさん、げんき？」だよ。 | Use my name: "Mika-san, how are you?"
+
+vocab: ミカさん | Mika-san | Mika (polite)
