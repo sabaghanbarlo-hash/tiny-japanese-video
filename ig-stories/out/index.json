@@ -45,6 +45,15 @@
     "status": "ready"
   },
   {
+    "id": "asai-01",
+    "title": "浅い - shallow",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-24T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "atarashii-01",
     "title": "新しい - new",
     "level": "N5",
@@ -81,6 +90,15 @@
     "status": "ready"
   },
   {
+    "id": "atsui-thick-01",
+    "title": "厚い - thick (flat things)",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-25T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "chiisai-01",
     "title": "小さい - small",
     "level": "N5",
@@ -96,6 +114,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-10-27T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "erai-01",
+    "title": "偉い - admirable",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-03T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -126,12 +153,30 @@
     "status": "ready"
   },
   {
+    "id": "hageshii-01",
+    "title": "激しい - intense",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-06T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "hayai-01",
     "title": "速い - fast",
     "level": "N5",
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-17T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "hayai-early-01",
+    "title": "早い - early",
+    "level": "N5",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-28T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -204,6 +249,15 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-23T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "kakkoii-01",
+    "title": "かっこいい - cool (stylish)",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-31T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -294,6 +348,42 @@
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-11-27T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "kusai-01",
+    "title": "臭い - smelly",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-27T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "kuwashii-01",
+    "title": "詳しい - knowledgeable",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-05T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "mabushii-01",
+    "title": "眩しい - dazzling",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-01T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "marui-01",
+    "title": "丸い - round",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-02T18:00:00+00:00",
     "status": "ready"
   },
   {
@@ -432,6 +522,15 @@
     "status": "ready"
   },
   {
+    "id": "sawagashii-01",
+    "title": "騒がしい - noisy",
+    "level": "N2",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-04T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "semai-01",
     "title": "狭い - cramped",
     "level": "N5",
@@ -450,12 +549,39 @@
     "status": "ready"
   },
   {
+    "id": "subarashii-01",
+    "title": "素晴らしい - wonderful",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-30T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "sugoi-01",
+    "title": "凄い - amazing",
+    "level": "N4",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-29T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
     "id": "sukunai-01",
     "title": "少ない - few",
     "level": "N4",
     "approved": true,
     "ready_to_publish": true,
     "publish_at": "2026-12-11T18:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "suppai-01",
+    "title": "酸っぱい - sour",
+    "level": "N3",
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-26T18:00:00+00:00",
     "status": "ready"
   },
   {
