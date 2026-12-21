@@ -1,0 +1,11 @@
+title: Alex said goodbye to Mika like this. She cried!
+episode: 59
+format: mistake
+scene: station
+weather: none
+
+Alex: ミカ、さようなら。 | Mika, farewell.
+Mika: えっ、もう あえないの！？ | Will I never see you again?!
+Mika: 「またね」だよ。 | Say "See you!"
+
+vocab: またね | mata ne | See you
