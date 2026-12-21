@@ -1,0 +1,11 @@
+title: Alex told a friend this in Japanese. Awkward!
+episode: 55
+format: mistake
+scene: park
+weather: none
+
+Alex: ミカ、すきです！ | Mika, I like you! (sounds like a confession!)
+Mika: えっ！？こくはく！？ | What?! Are you confessing?!
+Mika: 「いい ともだちだね」だよ。 | Say "You're a great friend."
+
+vocab: いい ともだちだね | ii tomodachi da ne | You're a great friend
