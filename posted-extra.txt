@@ -82,3 +82,4 @@ px-38-lets-go
 mx-00d-glue-ice-cream
 px-39-so-sleepy
 mx-00e-glue-daijoubu
+px-40-so-cute
