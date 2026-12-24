@@ -7,6 +7,10 @@ ffmpeg (encode). Runs on GitHub Actions, nothing to install locally.
 import time, argparse, asyncio, functools, glob, inspect, math, os, random, re, subprocess, sys, tempfile, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+try:                       # optional cozy lights for indoor backgrounds (cozy.py); COZY_LIGHTS=0 turns them off
+    import cozy as COZY
+except Exception:
+    COZY = None
 
 W, H, FPS, SR = 1080, 1920, 30, 24000
 CHAR_SCALE, CHAR_Y = 0.9, 300
@@ -1116,6 +1120,8 @@ def make_scene(scene, meta, header=True):
         for _ in range(90):
             x, y, r = gr.randint(0, W), gr.randint(TABLE_TOP + 130, H - 20), gr.randint(7, 14)
             d.ellipse((x - r, y - r // 2, x + r, y + r // 2), fill=gr.choice(gcols))
+    if COZY:                                          # cozy lights in rooms (outdoor scenes are left alone)
+        COZY.apply_inplace(bg, scene, floor_y=TABLE_TOP, layout="reel", outdoor=getattr(globals().get("FP"), "OUTDOOR", ()))
     if header:
         ep = f"Ep.{meta['episode']}  ·  " if meta.get("episode") else ""
         d.rounded_rectangle((60, 118, 1020, 252), radius=54, fill=(255, 255, 255, 238))

@@ -218,8 +218,18 @@ def scene_for(script):
     key = (script.meta.get("title", "") + "|" + str(script.meta.get("episode", ""))).encode("utf-8")
     return list(SCENES)[zlib.crc32(key) % len(SCENES)]
 
+try:                       # optional cozy lights for rooms (cozy.py in this package); COZY_LIGHTS=0 turns them off
+    from . import cozy as _cozy
+except Exception:
+    _cozy = None
+
+
+def _lit(img, name):
+    return img if _cozy is None else _cozy.apply(img, name, floor_y=HORIZON)
+
+
 _cache = {}
 def background(name):
     if name not in _cache:
-        img = Image.new("RGB", (W, H)); SCENES[name]["draw"](img); _cache[name] = img
+        img = Image.new("RGB", (W, H)); SCENES[name]["draw"](img); _cache[name] = _lit(img, name)
     return _cache[name].copy()
