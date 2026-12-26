@@ -85,3 +85,4 @@ mx-00e-glue-daijoubu
 px-40-so-cute
 mx-00f-glue-nekojita
 px-41-amazing
+mx-00g-suki-friend
