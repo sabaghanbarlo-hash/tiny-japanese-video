@@ -75,3 +75,12 @@ Seasonal Reels (Christmas cake 24 Dec, year-end 30 Dec, Happy New Year 1 Jan) ar
 ## Checks
 - Parsed with the repo's own `tinyjp` parser: 93 of 93 OK.
 - **The Japanese has not been checked by a native speaker.** Please skim, especially the Mistake & fix scripts (counters, family words, politeness) and the polite-no script (`ちょっと…`).
+
+## Daily lesson videos (Instagram)
+
+| Date | Time (UTC) | Video |
+|---|---|---|
+| 2026-12-29 | 12:00 | Day 1: morning routine |
+| 2026-12-30 | 12:00 | Day 2: ordering at a café |
+
+To add more: write a script in tiny-scene-reels/scenes/day/ and add its date to `day-schedule.json`.
