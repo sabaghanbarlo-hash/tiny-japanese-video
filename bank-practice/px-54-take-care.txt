@@ -1,0 +1,11 @@
+title: Say take care in Japanese
+episode: 54
+format: practice
+scene: station
+weather: none
+
+Mika: じゃあ、かえるね。 | Well, I'm heading home.
+Alex: きを つけてね。 | Take care.
+Mika: よく できました！ | Well done!
+
+vocab: きを つけて | ki o tsukete | take care

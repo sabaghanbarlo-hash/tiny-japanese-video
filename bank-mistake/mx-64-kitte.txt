@@ -1,0 +1,11 @@
+title: Alex asked for a stamp. Wrong!
+episode: 66
+format: mistake
+scene: store
+weather: none
+
+Alex: きてを ください！ | "Kite" instead of stamp
+Mika: きて？ | Kite?
+Mika: きってを ください。 | A stamp, please.
+
+vocab: きって | kitte | stamp

@@ -1,0 +1,14 @@
+title: Volcano in Japanese?
+format: card
+type: glue
+
+ask: What's "fire" in Japanese?
+word: 火 | hi | fire
+ask: And "mountain"?
+word: 山 | yama | mountain
+ask: So volcano is...
+guess: 火山 | ひやま | hi yama | volcano?
+say: No!
+real: 火山 | かざん | kazan | volcano
+shock: Same kanji, new sounds?!
+say: Joined kanji often change reading.

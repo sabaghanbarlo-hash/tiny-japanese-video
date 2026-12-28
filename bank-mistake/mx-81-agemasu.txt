@@ -1,0 +1,11 @@
+title: Alex mixed up give and receive. Wrong!
+episode: 83
+format: mistake
+scene: home
+weather: none
+
+Alex: ミカが わたしに あげます。 | Mika gives me (wrong verb)
+Mika: ちがうよ！ | Not quite!
+Mika: ミカが わたしに くれます。 | Mika gives it to me.
+
+vocab: くれます | kuremasu | gives to me

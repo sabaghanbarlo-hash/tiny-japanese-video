@@ -1,0 +1,11 @@
+title: Say are you okay in Japanese
+episode: 55
+format: practice
+scene: park
+weather: none
+
+Mika: いたい！ | Ouch!
+Alex: だいじょうぶ？ | Are you okay?
+Mika: いいね！ | Nice!
+
+vocab: だいじょうぶ | daijoubu | are you okay

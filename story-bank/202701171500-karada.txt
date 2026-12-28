@@ -1,0 +1,8 @@
+title: Person + origin = ?
+format: card
+type: compound
+
+part: 人 | ひと | hito | person
+part: 本 | ほん | hon | origin
+result: 体 | からだ | karada | body
+tip: Person plus "origin" (本) makes body.

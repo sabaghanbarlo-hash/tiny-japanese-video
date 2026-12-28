@@ -1,0 +1,11 @@
+title: Say see you tomorrow in Japanese
+episode: 63
+format: practice
+scene: street
+weather: none
+
+Mika: じゃあね。 | Bye.
+Alex: また あした！ | See you tomorrow!
+Mika: いいね！ | Nice!
+
+vocab: また あした | mata ashita | see you tomorrow

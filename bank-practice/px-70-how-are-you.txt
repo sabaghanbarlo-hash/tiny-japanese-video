@@ -1,0 +1,11 @@
+title: Say how are you in Japanese
+episode: 70
+format: practice
+scene: park
+weather: none
+
+Mika: おげんきですか。 | How are you?
+Alex: はい、げんきです！ | Yes, I'm well!
+Mika: よく できました！ | Well done!
+
+vocab: おげんきですか | ogenki desu ka | how are you

@@ -1,0 +1,11 @@
+title: Alex used arimasu for a person. Wrong!
+episode: 70
+format: mistake
+scene: park
+weather: none
+
+Alex: あそこに せんせいが あります。 | There is a teacher (as an object)
+Mika: ものじゃないよ！ | Not a thing!
+Mika: あそこに せんせいが います。 | The teacher is over there.
+
+vocab: います | imasu | there is (living)

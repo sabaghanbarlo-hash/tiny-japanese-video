@@ -1,0 +1,11 @@
+title: Alex said he doesn't know him. Wrong!
+episode: 75
+format: mistake
+scene: classroom
+weather: none
+
+Alex: しつもんが しりません。 | I don't know the question.
+Mika: ちがうよ！ | No!
+Mika: しつもんが わかりません。 | I don't understand the question.
+
+vocab: わかりません | wakarimasen | I don't understand

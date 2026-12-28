@@ -1,0 +1,8 @@
+title: Mouth + bird = ?
+format: card
+type: compound
+
+part: 口 | くち | kuchi | mouth
+part: 鳥 | とり | tori | bird
+result: 鳴く | なく | naku | to chirp
+tip: A bird opening its mouth: it sings.

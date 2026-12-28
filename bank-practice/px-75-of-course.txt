@@ -1,0 +1,11 @@
+title: Say of course in Japanese
+episode: 75
+format: practice
+scene: home
+weather: none
+
+Mika: てつだって くれる？ | Will you help me?
+Alex: もちろん！ | Of course!
+Mika: いいね！ | Nice!
+
+vocab: もちろん | mochiron | of course

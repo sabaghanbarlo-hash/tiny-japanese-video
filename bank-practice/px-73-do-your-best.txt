@@ -1,0 +1,11 @@
+title: Say do your best in Japanese
+episode: 73
+format: practice
+scene: classroom
+weather: none
+
+Mika: あしたは テストです。 | Tomorrow is the test.
+Alex: がんばって！ | Do your best!
+Mika: いいね！ | Nice!
+
+vocab: がんばって | ganbatte | do your best

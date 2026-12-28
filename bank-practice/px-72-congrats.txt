@@ -1,0 +1,11 @@
+title: Say congratulations in Japanese
+episode: 72
+format: practice
+scene: sakura
+weather: none
+
+Mika: ごうかくしました！ | I passed!
+Alex: おめでとう！ | Congratulations!
+Mika: よく できました！ | Well done!
+
+vocab: おめでとう | omedetou | congratulations

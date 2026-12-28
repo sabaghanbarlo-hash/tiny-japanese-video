@@ -1,0 +1,11 @@
+title: Alex called his teacher "you". Wrong!
+episode: 57
+format: mistake
+scene: classroom
+weather: none
+
+Alex: あなたの ペンですか？ | Is it YOUR pen? (too blunt)
+Mika: えっ、「あなた」？ | Huh, "anata"?
+Mika: せんせいの ペンですか。 | Is it your pen, Teacher?
+
+vocab: せんせい | sensei | teacher

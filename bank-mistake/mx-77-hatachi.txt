@@ -1,0 +1,11 @@
+title: Alex said age twenty wrong. Wrong!
+episode: 79
+format: mistake
+scene: cafe
+weather: none
+
+Alex: にじゅっさいです！ | I am "nijussai"!
+Mika: とくべつな ことばが あるよ。 | There's a special word.
+Mika: はたちです。 | I'm twenty.
+
+vocab: はたち | hatachi | 20 years old

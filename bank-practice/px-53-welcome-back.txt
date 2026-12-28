@@ -1,0 +1,11 @@
+title: Say welcome back in Japanese
+episode: 53
+format: practice
+scene: home
+weather: none
+
+Mika: ただいま！ | I'm home!
+Alex: おかえり！ | Welcome back!
+Mika: いいね！ | Nice!
+
+vocab: おかえり | okaeri | welcome back

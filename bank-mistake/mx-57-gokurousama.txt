@@ -1,0 +1,11 @@
+title: Alex said this to his boss. Wrong!
+episode: 59
+format: mistake
+scene: station
+weather: none
+
+Alex: ぶちょう、ごくろうさまです！ | Said to people below you
+Mika: ええっ！ | What!
+Mika: おつかれさまです。 | Thank you for your work.
+
+vocab: おつかれさまです | otsukaresama desu | thanks for your work

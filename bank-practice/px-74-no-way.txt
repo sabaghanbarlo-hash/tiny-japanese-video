@@ -1,0 +1,11 @@
+title: Say no way in Japanese
+episode: 74
+format: practice
+scene: cafe
+weather: none
+
+Mika: ミカは ねこを じゅっぴき かっています。 | Mika has ten cats.
+Alex: まさか！ | No way!
+Mika: よく できました！ | Well done!
+
+vocab: まさか | masaka | no way

@@ -1,0 +1,9 @@
+title: Now + day = ?
+format: card
+type: twist
+
+guess: 今日 | いまひ | imahi | today
+real: 今日 | きょう | kyou | today
+why: The pair is read as one special word.
+also: 明日 | あした | ashita | tomorrow
+also: 昨日 | きのう | kinou | yesterday

@@ -1,0 +1,11 @@
+title: Alex said he studies from a teacher wrong. Wrong!
+episode: 82
+format: mistake
+scene: classroom
+weather: none
+
+Alex: せんせいに べんきょうします。 | I study to the teacher.
+Mika: 「ならいます」だよ。 | Use "naraimasu".
+Mika: せんせいに ならいます。 | I learn from the teacher.
+
+vocab: ならいます | naraimasu | to learn from

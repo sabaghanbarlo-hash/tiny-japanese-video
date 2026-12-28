@@ -1,0 +1,11 @@
+title: Say that was fun in Japanese
+episode: 61
+format: practice
+scene: arcade
+weather: none
+
+Mika: そろそろ かえろう。 | Let's head home.
+Alex: たのしかった！ | That was fun!
+Mika: いいね！ | Nice!
+
+vocab: たのしかった | tanoshikatta | that was fun

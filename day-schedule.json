@@ -1,10 +1,78 @@
 [
-  {
-    "file": "day-01-morning.txt",
-    "post_at": "2026-12-29T12:00:00Z"
-  },
-  {
-    "file": "day-02-cafe.txt",
-    "post_at": "2026-12-30T12:00:00Z"
-  }
+ {
+  "file": "day-01-morning.txt",
+  "post_at": "2026-12-29T12:00:00Z"
+ },
+ {
+  "file": "day-02-cafe.txt",
+  "post_at": "2026-12-30T12:00:00Z"
+ },
+ {
+  "file": "day-03-the-particle-wa.txt",
+  "post_at": "2027-01-01T12:00:00Z"
+ },
+ {
+  "file": "day-04-the-word-desu.txt",
+  "post_at": "2027-01-03T12:00:00Z"
+ },
+ {
+  "file": "day-05-questions-with-ka.txt",
+  "post_at": "2027-01-04T12:00:00Z"
+ },
+ {
+  "file": "day-06-the-particle-no.txt",
+  "post_at": "2027-01-06T12:00:00Z"
+ },
+ {
+  "file": "day-07-ni-for-time.txt",
+  "post_at": "2027-01-08T12:00:00Z"
+ },
+ {
+  "file": "day-08-de-for-actions.txt",
+  "post_at": "2027-01-10T12:00:00Z"
+ },
+ {
+  "file": "day-09-arimasu-and-imasu.txt",
+  "post_at": "2027-01-11T12:00:00Z"
+ },
+ {
+  "file": "day-10-saying-you-like-things.txt",
+  "post_at": "2027-01-13T12:00:00Z"
+ },
+ {
+  "file": "day-11-yes-and-no-verbs.txt",
+  "post_at": "2027-01-15T12:00:00Z"
+ },
+ {
+  "file": "day-12-the-past-with-mashita.txt",
+  "post_at": "2027-01-17T12:00:00Z"
+ },
+ {
+  "file": "day-13-this-that-that-over-there.txt",
+  "post_at": "2027-01-18T12:00:00Z"
+ },
+ {
+  "file": "day-14-me-too-with-mo.txt",
+  "post_at": "2027-01-20T12:00:00Z"
+ },
+ {
+  "file": "day-15-and-with-the-word-to.txt",
+  "post_at": "2027-01-22T12:00:00Z"
+ },
+ {
+  "file": "day-16-from-and-until.txt",
+  "post_at": "2027-01-24T12:00:00Z"
+ },
+ {
+  "file": "day-17-asking-for-things.txt",
+  "post_at": "2027-01-25T12:00:00Z"
+ },
+ {
+  "file": "day-18-i-want-to-with-tai.txt",
+  "post_at": "2027-01-27T12:00:00Z"
+ },
+ {
+  "file": "day-19-not-cold-was-cold.txt",
+  "post_at": "2027-01-29T12:00:00Z"
+ }
 ]

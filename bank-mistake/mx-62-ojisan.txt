@@ -1,0 +1,11 @@
+title: Alex called a man grandpa. Wrong!
+episode: 64
+format: mistake
+scene: park
+weather: none
+
+Alex: おじいさん、こんにちは！ | Hello, grandpa!
+Mika: まだ わかいよ！ | I'm still young!
+Mika: おじさん、こんにちは！ | Hello, sir!
+
+vocab: おじさん | ojisan | middle-aged man, uncle

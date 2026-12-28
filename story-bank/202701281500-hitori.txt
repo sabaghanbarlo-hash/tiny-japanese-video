@@ -1,0 +1,9 @@
+title: One + person = ?
+format: card
+type: twist
+
+guess: 一人 | いちにん | ichinin | one person
+real: 一人 | ひとり | hitori | one person
+why: One and two people have their own words.
+also: 二人 | ふたり | futari | two people
+also: 三人 | さんにん | sannin | three people

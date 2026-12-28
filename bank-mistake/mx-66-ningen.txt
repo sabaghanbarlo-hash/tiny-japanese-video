@@ -1,0 +1,11 @@
+title: Alex ordered a human. Wrong!
+episode: 68
+format: mistake
+scene: restaurant
+weather: none
+
+Alex: にんげんを ください！ | A human, please!
+Mika: こわい！ | Scary!
+Mika: にんじんを ください。 | Carrots, please.
+
+vocab: にんじん | ninjin | carrot

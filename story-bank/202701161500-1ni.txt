@@ -1,0 +1,9 @@
+title: One day: date or length?
+format: card
+type: twist
+
+guess: 一日 | いちにち | ichinichi | the first of the month
+real: 一日 | ついたち | tsuitachi | the first of the month
+why: The date has a special reading. Ichinichi means one whole day.
+also: 二日 | ふつか | futsuka | the second
+also: 三日 | みっか | mikka | the third

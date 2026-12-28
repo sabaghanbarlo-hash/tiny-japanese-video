@@ -1,0 +1,11 @@
+title: Say no problem in Japanese
+episode: 56
+format: practice
+scene: cafe
+weather: none
+
+Mika: おくれて ごめんね。 | Sorry I'm late.
+Alex: ぜんぜん だいじょうぶ！ | No problem at all!
+Mika: よく できました！ | Well done!
+
+vocab: ぜんぜん だいじょうぶ | zenzen daijoubu | no problem

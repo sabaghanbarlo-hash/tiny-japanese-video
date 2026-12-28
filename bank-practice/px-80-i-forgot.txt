@@ -1,0 +1,11 @@
+title: Say I forgot in Japanese
+episode: 80
+format: practice
+scene: classroom
+weather: none
+
+Mika: しゅくだいは？ | Your homework?
+Alex: わすれました。 | I forgot.
+Mika: よく できました！ | Well done!
+
+vocab: わすれました | wasuremashita | I forgot

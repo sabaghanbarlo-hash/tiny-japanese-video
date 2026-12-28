@@ -1,0 +1,11 @@
+title: Alex counted one cat wrong. Wrong!
+episode: 78
+format: mistake
+scene: home
+weather: none
+
+Alex: ねこが いちひき います。 | There is "ichihiki" cat.
+Mika: いちひき？ | Ichihiki?
+Mika: ねこが いっぴき います。 | There is one cat.
+
+vocab: いっぴき | ippiki | one small animal

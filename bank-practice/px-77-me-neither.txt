@@ -1,0 +1,11 @@
+title: Say me neither in Japanese
+episode: 77
+format: practice
+scene: cafe
+weather: none
+
+Mika: コーヒーは のみません。 | I don't drink coffee.
+Alex: わたしも のみません。 | Me neither.
+Mika: いいね！ | Nice!
+
+vocab: わたしも | watashi mo | me neither

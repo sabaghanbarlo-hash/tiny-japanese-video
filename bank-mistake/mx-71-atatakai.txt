@@ -1,0 +1,11 @@
+title: Alex used the wrong word for warm coffee. Wrong!
+episode: 73
+format: mistake
+scene: cafe
+weather: none
+
+Alex: あつい コーヒーを ください。 | He wanted warm, but said hot.
+Mika: あつすぎるよ？ | That will be very hot?
+Mika: あたたかい コーヒーを ください。 | A warm coffee, please.
+
+vocab: あたたかい | atatakai | warm

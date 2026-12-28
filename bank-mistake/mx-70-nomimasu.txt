@@ -1,0 +1,11 @@
+title: Alex said he eats medicine. Wrong!
+episode: 72
+format: mistake
+scene: hospital
+weather: none
+
+Alex: くすりを たべます。 | I eat medicine.
+Mika: たべるの？ | You eat it?
+Mika: くすりを のみます。 | I take medicine.
+
+vocab: のみます | nomimasu | drink, take medicine

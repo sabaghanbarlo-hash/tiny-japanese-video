@@ -1,0 +1,11 @@
+title: Alex called his aunt grandma. Wrong!
+episode: 65
+format: mistake
+scene: home
+weather: none
+
+Alex: おばあさん、おはよう！ | Good morning, grandma!
+Mika: おばあさん！？ | Grandma?!
+Mika: おばさん、おはよう！ | Good morning, auntie!
+
+vocab: おばさん | obasan | aunt

@@ -1,0 +1,11 @@
+title: Alex mixed borrow and lend. Wrong!
+episode: 85
+format: mistake
+scene: classroom
+weather: none
+
+Alex: ペンを かしても いいですか。 | May I LEND a pen?
+Mika: かりる？ かす？ | Borrow or lend?
+Mika: ペンを かりても いいですか。 | May I borrow a pen?
+
+vocab: かりて | karite | borrow

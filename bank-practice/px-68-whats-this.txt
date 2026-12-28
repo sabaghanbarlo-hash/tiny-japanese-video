@@ -1,0 +1,11 @@
+title: Say what's this in Japanese
+episode: 68
+format: practice
+scene: store
+weather: none
+
+Mika: いらっしゃいませ！ | Welcome!
+Alex: これは なんですか。 | What is this?
+Mika: よく できました！ | Well done!
+
+vocab: なんですか | nan desu ka | what's this

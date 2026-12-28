@@ -1,0 +1,11 @@
+title: Say I'm happy in Japanese
+episode: 60
+format: practice
+scene: park
+weather: none
+
+Mika: これ、プレゼント！ | Here's a present!
+Alex: うれしい！ | I'm happy!
+Mika: よく できました！ | Well done!
+
+vocab: うれしい | ureshii | I'm happy

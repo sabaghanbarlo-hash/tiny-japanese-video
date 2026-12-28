@@ -1,0 +1,14 @@
+title: Rice ball in Japanese?
+format: card
+type: glue
+
+ask: What's "rice" in Japanese?
+word: ご飯 | gohan | cooked rice
+ask: And "ball"?
+word: 玉 | tama | ball
+ask: So rice ball is...
+guess: ご飯玉 | ごはんだま | gohan dama | rice ball?
+say: No!
+real: おにぎり | | onigiri | rice ball
+shock: Where is the gohan?!
+say: It comes from nigiru, to squeeze.

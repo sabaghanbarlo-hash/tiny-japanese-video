@@ -1,0 +1,11 @@
+title: Say not yet in Japanese
+episode: 76
+format: practice
+scene: home
+weather: none
+
+Mika: しゅくだい、おわった？ | Finished your homework?
+Alex: まだです。 | Not yet.
+Mika: よく できました！ | Well done!
+
+vocab: まだ | mada | not yet

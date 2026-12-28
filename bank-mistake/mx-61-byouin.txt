@@ -1,0 +1,11 @@
+title: Alex asked for a hair salon. Wrong!
+episode: 63
+format: mistake
+scene: street
+weather: none
+
+Alex: びょういんは どこですか。 | Where is the hospital?
+Mika: だいじょうぶ！？ | Are you OK?!
+Mika: びよういんは どこですか。 | Where is the hair salon?
+
+vocab: びよういん | biyouin | hair salon

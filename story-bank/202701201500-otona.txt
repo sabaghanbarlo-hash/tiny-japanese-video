@@ -1,0 +1,9 @@
+title: Big + person = ?
+format: card
+type: twist
+
+guess: 大人 | だいじん | daijin | adult
+real: 大人 | おとな | otona | adult
+why: This pair has its own reading.
+also: 大きい | おおきい | ookii | big
+also: 一人 | ひとり | hitori | one person

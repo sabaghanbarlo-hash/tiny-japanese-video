@@ -1,0 +1,11 @@
+title: Alex said prisoner for husband. Wrong!
+episode: 69
+format: mistake
+scene: park
+weather: none
+
+Alex: こちらは しゅうじんです。 | This is a prisoner.
+Mika: しゅうじん！？ | A prisoner?!
+Mika: こちらは しゅじんです。 | This is my husband.
+
+vocab: しゅじん | shujin | husband

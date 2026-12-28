@@ -1,0 +1,11 @@
+title: Alex said this to his boss. Wrong!
+episode: 61
+format: mistake
+scene: station
+weather: none
+
+Alex: ぶちょう、りょうかいです！ | Roger that, boss!
+Mika: かるすぎるよ！ | Too casual!
+Mika: かしこまりました。 | Certainly.
+
+vocab: かしこまりました | kashikomarimashita | certainly

@@ -1,0 +1,11 @@
+title: Say who is it in Japanese
+episode: 69
+format: practice
+scene: home
+weather: none
+
+Mika: ピンポーン！ | Ding dong!
+Alex: どなたですか。 | Who is it?
+Mika: いいね！ | Nice!
+
+vocab: どなた | donata | who is it

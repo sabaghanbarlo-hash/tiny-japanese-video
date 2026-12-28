@@ -1,0 +1,11 @@
+title: Alex asked for cold water wrong. Wrong!
+episode: 74
+format: mistake
+scene: restaurant
+weather: none
+
+Alex: さむい みずを ください。 | Cold-weather water, please.
+Mika: みずは さむくないよ。 | Water isn't "samui".
+Mika: つめたい みずを ください。 | Cold water, please.
+
+vocab: つめたい | tsumetai | cold to touch

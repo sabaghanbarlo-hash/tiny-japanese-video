@@ -1,0 +1,11 @@
+title: Alex counted one bottle wrong. Wrong!
+episode: 77
+format: mistake
+scene: izakaya
+weather: none
+
+Alex: ビールを いちほん ください。 | One beer, "ichihon".
+Mika: いちほん？ | Ichihon?
+Mika: ビールを いっぽん ください。 | One beer, please.
+
+vocab: いっぽん | ippon | one long thing

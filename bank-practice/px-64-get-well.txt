@@ -1,0 +1,11 @@
+title: Say get well soon in Japanese
+episode: 64
+format: practice
+scene: hospital
+weather: none
+
+Mika: かぜを ひきました。 | I caught a cold.
+Alex: おだいじに。 | Get well soon.
+Mika: よく できました！ | Well done!
+
+vocab: おだいじに | odaiji ni | get well soon

@@ -1,0 +1,11 @@
+title: Alex said go instead of come. Wrong!
+episode: 71
+format: mistake
+scene: home
+weather: none
+
+Alex: いま きます！ | I come now! (to you)
+Mika: きみの いえは ここだよ。 | You mean my place?
+Mika: いま いきます！ | I am coming (to you)!
+
+vocab: いきます | ikimasu | to go

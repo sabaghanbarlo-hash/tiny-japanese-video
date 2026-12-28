@@ -1,0 +1,8 @@
+title: Upper + hand = ?
+format: card
+type: twist
+
+guess: 上手 | うえて | uete | good at
+real: 上手 | じょうず | jouzu | good at
+why: Skill words have their own reading.
+also: 下手 | へた | heta | bad at

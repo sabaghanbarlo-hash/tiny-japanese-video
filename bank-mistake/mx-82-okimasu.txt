@@ -1,0 +1,11 @@
+title: Alex mixed wake up and wake someone. Wrong!
+episode: 84
+format: mistake
+scene: home
+weather: none
+
+Alex: はは を おきます。 | I put down my mom.
+Mika: おかあさんを おくの！？ | Put her down?!
+Mika: はは を おこします。 | I wake my mom up.
+
+vocab: おこします | okoshimasu | to wake someone

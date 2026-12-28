@@ -1,0 +1,11 @@
+title: Say just a little in Japanese
+episode: 78
+format: practice
+scene: restaurant
+weather: none
+
+Mika: にほんご、できる？ | Can you speak Japanese?
+Alex: すこしだけ。 | Just a little.
+Mika: よく できました！ | Well done!
+
+vocab: すこし | sukoshi | just a little

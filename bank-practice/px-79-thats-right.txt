@@ -1,0 +1,11 @@
+title: Say that's right in Japanese
+episode: 79
+format: practice
+scene: station
+weather: none
+
+Mika: でんしゃは さんじですね。 | The train is at three, right?
+Alex: そうです！ | That's right!
+Mika: いいね！ | Nice!
+
+vocab: そうです | sou desu | that's right

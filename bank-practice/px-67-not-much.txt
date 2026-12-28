@@ -1,0 +1,11 @@
+title: Say I don't like it much in Japanese
+episode: 67
+format: practice
+scene: restaurant
+weather: none
+
+Mika: なっとう、すき？ | Do you like natto?
+Alex: あまり すきじゃないです。 | I don't like it much.
+Mika: いいね！ | Nice!
+
+vocab: あまり | amari | I don't like it much

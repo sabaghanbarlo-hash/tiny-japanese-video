@@ -1,0 +1,11 @@
+title: Alex tried to say cute. Wrong!
+episode: 62
+format: mistake
+scene: park
+weather: none
+
+Alex: この いぬ、こわい！ | This dog is scary!
+Mika: こわい！？ | Scary?!
+Mika: この いぬ、かわいい！ | This dog is cute!
+
+vocab: かわいい | kawaii | cute

@@ -1,0 +1,11 @@
+title: Say good job today in Japanese
+episode: 62
+format: practice
+scene: station
+weather: none
+
+Mika: おわった！ | Done!
+Alex: おつかれさま！ | Good job!
+Mika: よく できました！ | Well done!
+
+vocab: おつかれさま | otsukaresama | good job today

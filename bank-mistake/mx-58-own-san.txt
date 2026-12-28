@@ -1,0 +1,11 @@
+title: Alex added san to his own name. Wrong!
+episode: 60
+format: mistake
+scene: classroom
+weather: none
+
+Alex: わたしは アレックスさんです。 | I am Mr. Alex.
+Mika: じぶんに「さん」？ | "San" for yourself?
+Mika: わたしは アレックスです。 | I am Alex.
+
+vocab: アレックスです | arekkusu desu | I'm Alex

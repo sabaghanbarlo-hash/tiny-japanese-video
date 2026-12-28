@@ -1,0 +1,11 @@
+title: Alex mixed up sit and touch. Wrong!
+episode: 67
+format: mistake
+scene: classroom
+weather: none
+
+Alex: ここに さわって ください。 | Please touch here.
+Mika: さわるの？ | Touch it?
+Mika: ここに すわって ください。 | Please sit here.
+
+vocab: すわって | suwatte | sit

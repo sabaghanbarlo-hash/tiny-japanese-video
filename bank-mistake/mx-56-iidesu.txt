@@ -1,0 +1,11 @@
+title: Alex said this to refuse a bag. Wrong!
+episode: 58
+format: mistake
+scene: store
+weather: none
+
+Alex: はい、いいです！ | Yes, it's good! (unclear)
+Mika: ふくろ、いる？ いらない？ | Do you want a bag or not?
+Mika: いいえ、けっこうです。 | No, thank you.
+
+vocab: けっこうです | kekkou desu | no thank you

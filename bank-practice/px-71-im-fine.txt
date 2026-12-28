@@ -1,0 +1,11 @@
+title: Say I'm fine in Japanese
+episode: 71
+format: practice
+scene: cafe
+weather: none
+
+Mika: つかれてない？ | Aren't you tired?
+Alex: へいきだよ。 | I'm fine.
+Mika: いいね！ | Nice!
+
+vocab: へいき | heiki | I'm fine

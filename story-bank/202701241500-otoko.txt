@@ -1,0 +1,8 @@
+title: Rice field + power = ?
+format: card
+type: compound
+
+part: 田 | た | ta | rice field
+part: 力 | ちから | chikara | power
+result: 男 | おとこ | otoko | man
+tip: Strength in the rice field.

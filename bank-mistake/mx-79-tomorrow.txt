@@ -1,0 +1,11 @@
+title: Alex mixed tomorrow with the past. Wrong!
+episode: 81
+format: mistake
+scene: home
+weather: none
+
+Alex: あした いきました。 | I went tomorrow.
+Mika: あしたは まだだよ！ | Tomorrow hasn't come!
+Mika: あした いきます。 | I will go tomorrow.
+
+vocab: いきます | ikimasu | will go

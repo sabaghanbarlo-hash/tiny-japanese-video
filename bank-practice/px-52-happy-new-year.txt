@@ -1,0 +1,11 @@
+title: Say Happy New Year in Japanese
+episode: 52
+format: practice
+scene: shrine
+weather: none
+
+Mika: あけまして おめでとう！ | Happy New Year!
+Alex: ことしも よろしくね。 | Let's get along this year too.
+Mika: よく できました！ | Well done!
+
+vocab: あけまして おめでとう | akemashite omedetou | Happy New Year

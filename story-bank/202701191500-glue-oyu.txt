@@ -1,0 +1,14 @@
+title: Hot water in Japanese?
+format: card
+type: glue
+
+ask: What's "hot" in Japanese?
+word: 熱い | atsui | hot
+ask: And "water"?
+word: 水 | mizu | water
+ask: So hot water is...
+guess: 熱い水 | あついみず | atsui mizu | hot water?
+say: No!
+real: お湯 | おゆ | oyu | hot water
+shock: A whole new word?!
+say: Mizu is only cool water.

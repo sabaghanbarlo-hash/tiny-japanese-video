@@ -1,0 +1,11 @@
+title: Alex counted two people wrong. Wrong!
+episode: 76
+format: mistake
+scene: restaurant
+weather: none
+
+Alex: ににんです！ | Ninin desu!
+Mika: ににん？ | Ninin?
+Mika: ふたりです。 | Two people.
+
+vocab: ふたり | futari | two people

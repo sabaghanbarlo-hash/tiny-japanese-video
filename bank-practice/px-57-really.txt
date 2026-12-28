@@ -1,0 +1,11 @@
+title: Say really in Japanese
+episode: 57
+format: practice
+scene: cafe
+weather: none
+
+Mika: にほんに いくよ！ | I'm going to Japan!
+Alex: ほんとう？ | Really?
+Mika: いいね！ | Nice!
+
+vocab: ほんとう | hontou | really

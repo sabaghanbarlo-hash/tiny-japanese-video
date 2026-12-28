@@ -1,0 +1,11 @@
+title: Alex mixed need and exist. Wrong!
+episode: 86
+format: mistake
+scene: store
+weather: none
+
+Alex: ふくろは いますか。 | Is the bag alive?
+Mika: ふくろは いきもの？ | Is it alive?
+Mika: ふくろは いりますか。 | Do you need a bag?
+
+vocab: いります | irimasu | to need

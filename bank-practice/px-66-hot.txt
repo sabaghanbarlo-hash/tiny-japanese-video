@@ -1,0 +1,11 @@
+title: Say it's hot in Japanese
+episode: 66
+format: practice
+scene: beach
+weather: none
+
+Mika: いい てんきだね。 | Nice weather.
+Alex: あついですね。 | It's hot, isn't it.
+Mika: よく できました！ | Well done!
+
+vocab: あついです | atsui desu | it's hot

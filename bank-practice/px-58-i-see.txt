@@ -1,0 +1,11 @@
+title: Say I see in Japanese
+episode: 58
+format: practice
+scene: classroom
+weather: none
+
+Mika: これは こうするんです。 | You do it like this.
+Alex: なるほど。 | I see.
+Mika: よく できました！ | Well done!
+
+vocab: なるほど | naruhodo | I see

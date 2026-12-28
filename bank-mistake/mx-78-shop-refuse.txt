@@ -1,0 +1,11 @@
+title: Alex refused a point card like this. Wrong!
+episode: 80
+format: mistake
+scene: store
+weather: none
+
+Alex: ポイントカード、ない！ | Point card, no!
+Mika: もっと やさしく！ | More politely!
+Mika: ないです。だいじょうぶです。 | I don't have one. That's OK.
+
+vocab: だいじょうぶです | daijoubu desu | it's fine

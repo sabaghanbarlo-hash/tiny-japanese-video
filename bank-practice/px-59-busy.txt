@@ -1,0 +1,11 @@
+title: Say I'm busy in Japanese
+episode: 59
+format: practice
+scene: station
+weather: none
+
+Mika: いま、ひま？ | Free now?
+Alex: ごめん、いそがしいです。 | Sorry, I'm busy.
+Mika: いいね！ | Nice!
+
+vocab: いそがしいです | isogashii desu | I'm busy

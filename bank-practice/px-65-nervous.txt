@@ -1,0 +1,11 @@
+title: Say I'm nervous in Japanese
+episode: 65
+format: practice
+scene: classroom
+weather: none
+
+Mika: つぎは アレックスの ばんだよ。 | You're next, Alex.
+Alex: きんちょうします！ | I'm nervous!
+Mika: いいね！ | Nice!
+
+vocab: きんちょうします | kinchou shimasu | I'm nervous

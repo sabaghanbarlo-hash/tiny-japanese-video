@@ -1,0 +1,8 @@
+title: Woman + child = ?
+format: card
+type: compound
+
+part: 女 | おんな | onna | woman
+part: 子 | こ | ko | child
+result: 好き | すき | suki | to like
+tip: A mother and child: something you love.

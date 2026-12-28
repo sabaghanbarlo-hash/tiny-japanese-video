@@ -1,0 +1,11 @@
+title: Say enjoy your trip in Japanese
+episode: 81
+format: practice
+scene: airport
+weather: none
+
+Mika: いってきます！ | I'm off!
+Alex: たのしんで きてね！ | Enjoy your trip!
+Mika: いいね！ | Nice!
+
+vocab: たのしんで | tanoshinde | enjoy your trip
