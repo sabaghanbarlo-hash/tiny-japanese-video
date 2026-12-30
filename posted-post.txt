@@ -6,3 +6,4 @@
 05-naruto-words
 06-onepiece-words
 07-sports-words
+08-detective-words
