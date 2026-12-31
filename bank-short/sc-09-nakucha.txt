@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 9
+scene: cafe
+long: かえら|なくては
+drop: 
+short: かえら|なくちゃ
+meaning: I have to go home
+pron: kaeranakucha
+long2: ねなくては
+short2: ねなくちゃ
+meaning2: I have to sleep

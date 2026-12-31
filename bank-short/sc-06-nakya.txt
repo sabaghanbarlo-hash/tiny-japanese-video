@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 6
+scene: park
+long: いか|なければ
+drop: 
+short: いか|なきゃ
+meaning: I’ve got to go
+pron: ikanakya
+long2: たべなければ
+short2: たべなきゃ
+meaning2: I’ve got to eat

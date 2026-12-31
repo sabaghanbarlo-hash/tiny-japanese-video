@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 8
+scene: classroom
+long: それでは|また
+drop: 
+short: じゃ|また
+meaning: See you then
+pron: ja mata
+long2: それでは、はじめます
+short2: じゃ、はじめます
+meaning2: Okay, let’s start

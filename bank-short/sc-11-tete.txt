@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 11
+scene: apartment
+long: まって|い|て
+drop: い
+short: まって|て
+meaning: Wait for me
+pron: mattete
+long2: みていて
+short2: みてて
+meaning2: Watch me

@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 2
+scene: park
+long: して|い|る
+drop: い
+short: して|る
+meaning: I’m doing it
+pron: shiteru
+long2: たべている
+short2: たべてる
+meaning2: I’m eating

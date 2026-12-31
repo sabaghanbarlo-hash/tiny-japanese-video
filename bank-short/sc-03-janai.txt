@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 3
+scene: apartment
+long: がくせい|では|ない
+drop: 
+short: がくせい|じゃ|ない
+meaning: I’m not a student
+pron: gakusei ja nai
+long2: それではない
+short2: それじゃない
+meaning2: not that one

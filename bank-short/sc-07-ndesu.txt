@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 7
+scene: apartment
+long: どうした|の|ですか
+drop: 
+short: どうした|んですか
+meaning: What happened?
+pron: doushitan desu ka
+long2: いくのです
+short2: いくんです
+meaning2: I’m going, you see
