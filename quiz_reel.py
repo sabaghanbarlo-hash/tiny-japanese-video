@@ -193,7 +193,8 @@ def main():
         p.stdin.close()
         if p.wait() != 0:
             sys.exit("::error::FFmpeg failed while encoding the quiz.")
-    draw(bg, meta, items, 0, 0, None, None, 0, 1.0).convert("RGB").save(base + ".jpg", quality=92)
+    import thumbs
+    thumbs.quiz(bg, meta, items).save(base + ".jpg", quality=92)
     open(base + ".caption.txt", "w", encoding="utf-8").write(caption(meta, items))
     json.dump(dict(title=meta["title"], episode=meta["episode"], seconds=round(n / FPS, 1)), open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False)
     print(f"Wrote {mp4} ({n / FPS:.1f}s)")

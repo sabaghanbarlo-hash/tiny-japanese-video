@@ -200,8 +200,8 @@ def main():
         p.stdin.close()
         if p.wait() != 0:
             sys.exit("::error::FFmpeg failed while encoding the shortcut reel.")
-    cover = dict(tiles=m["short"], head=f"= {m['meaning']}")
-    draw(bg, m, cover, 0, 0, 1.0).convert("RGB").save(base + ".jpg", quality=92)
+    import thumbs
+    thumbs.shortcut(bg, m).save(base + ".jpg", quality=92)
     open(base + ".caption.txt", "w", encoding="utf-8").write(caption(m))
     json.dump(dict(title=m["title"], episode=m["episode"], seconds=round(n / FPS, 1)), open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False)
     print(f"Wrote {mp4} ({n / FPS:.1f}s)")

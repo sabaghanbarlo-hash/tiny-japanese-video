@@ -33,7 +33,7 @@ jobs:
           STEM: ${{ steps.pick.outputs.stem }}
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
-          git add -f "output/$STEM.mp4"
+          git add -f "output/$STEM.mp4" "output/$STEM.jpg"
           git commit -m "Daily lesson video [skip ci]"
           git pull --rebase && git push
           gh workflow run deploy-queue.yml
