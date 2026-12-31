@@ -12,6 +12,7 @@ for item in json.load(open("day-schedule.json")):
     stem = "lesson-jp-" + name
     os.makedirs("output", exist_ok=True)
     shutil.copy(f"out-day/{name}.mp4", f"output/{stem}.mp4")
+    shutil.copy(f"out-day/{name}.jpg", f"output/{stem}.jpg")
     shutil.copy(f"out-day/{name}.caption.txt", f"out-day/{stem}.caption")
     print(f"name={name}\nstem={stem}")
     break
