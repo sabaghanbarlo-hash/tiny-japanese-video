@@ -1,0 +1,13 @@
+title: Body in Japanese: how many do you know?
+episode: 12
+scene: classroom
+topic: Body
+
+Head | あたま | atama
+Hand | て | te
+Foot | あし | ashi
+Eyes | め | me
+Mouth | くち | kuchi
+Nose | はな | hana
+Ear | みみ | mimi
+Hair | かみ | kami

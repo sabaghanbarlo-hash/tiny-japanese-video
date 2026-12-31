@@ -1,0 +1,13 @@
+title: At a restaurant in Japanese: how many do you know?
+episode: 8
+scene: restaurant
+topic: At a restaurant
+
+The menu | メニュー | menyuu
+The bill | おかいけい | okaikei
+Glass | コップ | koppu
+Fork | フォーク | fooku
+Chopsticks | おはし | ohashi
+Spoon | スプーン | supuun
+Please | おねがいします | onegai shimasu
+Thanks for the meal | ごちそうさま | gochisousama

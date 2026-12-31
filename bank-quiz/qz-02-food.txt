@@ -1,0 +1,13 @@
+title: Food in Japanese: how many do you know?
+episode: 2
+scene: cafe
+topic: Food
+
+Rice | ごはん | gohan
+Bread | パン | pan
+Egg | たまご | tamago
+Water | みず | mizu
+Meat | にく | niku
+Fish | さかな | sakana
+Vegetables | やさい | yasai
+Fruit | くだもの | kudamono

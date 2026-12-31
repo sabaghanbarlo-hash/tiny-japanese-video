@@ -1,0 +1,13 @@
+title: Daily actions in Japanese: how many do you know?
+episode: 11
+scene: apartment
+topic: Daily actions
+
+To eat | たべる | taberu
+To drink | のむ | nomu
+To sleep | ねる | neru
+To read | よむ | yomu
+To write | かく | kaku
+To walk | あるく | aruku
+To work | はたらく | hataraku
+To cook | りょうりする | ryouri suru

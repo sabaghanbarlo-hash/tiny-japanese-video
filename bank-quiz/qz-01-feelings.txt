@@ -1,0 +1,13 @@
+title: Feelings in Japanese: how many do you know?
+episode: 1
+scene: park
+topic: Feelings
+
+Happy | うれしい | ureshii
+Sad | かなしい | kanashii
+Tired | つかれた | tsukareta
+Angry | おこってる | okotteru
+Fun | たのしい | tanoshii
+Scary | こわい | kowai
+I’m cold | さむい | samui
+I’m hungry | おなかすいた | onaka suita
