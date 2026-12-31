@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 10
+scene: park
+long: み|ら|れる
+drop: ら
+short: み|れる
+meaning: can watch
+pron: mireru
+long2: たべられる
+short2: たべれる
+meaning2: can eat

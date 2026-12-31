@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 1
+scene: cafe
+long: わから|ない
+drop: 
+short: わかん|ない
+meaning: I don’t understand
+pron: wakannai
+long2: つまらない
+short2: つまんない
+meaning2: it’s boring

@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 4
+scene: classroom
+long: わすれて|しまった
+drop: 
+short: わすれ|ちゃった
+meaning: Oops, I forgot
+pron: wasurechatta
+long2: たべてしまった
+short2: たべちゃった
+meaning2: I ate it all

@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 5
+scene: cafe
+long: かって|おく
+drop: 
+short: かっ|とく
+meaning: I’ll buy it in advance
+pron: kattoku
+long2: しておく
+short2: しとく
+meaning2: I’ll get it done

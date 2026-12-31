@@ -1,0 +1,11 @@
+title: Japanese people don’t say it like that
+episode: 12
+scene: classroom
+long: なん|という|の
+drop: 
+short: なん|ていう|の
+meaning: What’s it called?
+pron: nan te iu no
+long2: という
+short2: っていう
+meaning2: called

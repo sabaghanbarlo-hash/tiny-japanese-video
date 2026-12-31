@@ -77,6 +77,8 @@ jobs:
             elif grep -qiE '^format:[[:space:]]*story' "$f"; then
               # Story mode: animated story (walking, acting, vocabulary). Writes the mp4, cover, srt and caption.
               python story.py "$f" -o output
+            elif [[ "$f" == bank-short/* ]]; then
+              python shortcut_reel.py "$f" -o "output/$(basename "${f%.txt}").mp4"
             elif [[ "$f" == bank-quiz/* ]]; then
               python quiz_reel.py "$f" -o "output/$(basename "${f%.txt}").mp4"
             elif grep -qiE '^format:[[:space:]]*(practice|mistake)' "$f"; then
