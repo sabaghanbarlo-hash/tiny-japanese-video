@@ -1,0 +1,13 @@
+title: Weather in Japanese: how many do you know?
+episode: 5
+scene: park
+topic: Weather
+
+It’s hot | あついね | atsui ne
+It’s cold | さむいね | samui ne
+Rain | あめ | ame
+Snow | ゆき | yuki
+Nice weather | いいてんき | ii tenki
+Sun | たいよう | taiyou
+Cloud | くも | kumo
+Wind | かぜ | kaze

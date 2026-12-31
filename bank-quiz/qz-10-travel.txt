@@ -1,0 +1,13 @@
+title: Travel in Japanese: how many do you know?
+episode: 10
+scene: station
+topic: Travel
+
+Train | でんしゃ | densha
+Plane | ひこうき | hikouki
+Ticket | きっぷ | kippu
+Suitcase | スーツケース | suutsukeesu
+Station | えき | eki
+Hotel | ホテル | hoteru
+Passport | パスポート | pasupooto
+Map | ちず | chizu

@@ -1,0 +1,13 @@
+title: Animals in Japanese: how many do you know?
+episode: 3
+scene: park
+topic: Animals
+
+Cat | ねこ | neko
+Dog | いぬ | inu
+Bird | とり | tori
+Rabbit | うさぎ | usagi
+Horse | うま | uma
+Bear | くま | kuma
+Mouse | ねずみ | nezumi
+Elephant | ぞう | zou

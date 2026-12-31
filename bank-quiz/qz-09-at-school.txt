@@ -1,0 +1,13 @@
+title: At school in Japanese: how many do you know?
+episode: 9
+scene: classroom
+topic: At school
+
+Book | ほん | hon
+Pen | ペン | pen
+Pencil | えんぴつ | enpitsu
+Bag | かばん | kaban
+Teacher | せんせい | sensei
+Student | がくせい | gakusei
+Notebook | ノート | nooto
+Homework | しゅくだい | shukudai

@@ -1,0 +1,13 @@
+title: Around the house in Japanese: how many do you know?
+episode: 4
+scene: apartment
+topic: Around the house
+
+Door | ドア | doa
+Window | まど | mado
+Table | テーブル | teeburu
+Chair | いす | isu
+Bed | ベッド | beddo
+Key | かぎ | kagi
+Kitchen | だいどころ | daidokoro
+Mirror | かがみ | kagami

@@ -1,0 +1,13 @@
+title: Colors in Japanese: how many do you know?
+episode: 7
+scene: classroom
+topic: Colors
+
+Red | あか | aka
+Blue | あお | ao
+Green | みどり | midori
+Yellow | きいろ | kiiro
+Black | くろ | kuro
+White | しろ | shiro
+Pink | ピンク | pinku
+Purple | むらさき | murasaki
