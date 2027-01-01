@@ -99,3 +99,4 @@ mx-00l-teacher-gift
 px-46-colors
 mx-38-got-it-teacher
 sc-01-wakannai
+px-47-please-sit
