@@ -185,3 +185,4 @@ px-46-colors
 202612281703-twist-yoji
 mx-38-got-it-teacher
 sc-01-wakannai
+px-47-please-sit
